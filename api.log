@@ -1,0 +1,868 @@
+[2025-12-16 16:58:00] Requisição: GET
+[2025-12-16 16:59:08] Requisição: GET
+[2025-12-16 16:59:32] Requisição: GET
+[2025-12-16 16:59:45] Requisição: GET
+[2025-12-16 17:01:03] Requisição: POST
+[2025-12-16 17:01:03] Dados salvos com sucesso
+[2025-12-16 17:01:11] Requisição: GET
+[2025-12-16 17:01:24] Requisição: GET
+[2025-12-16 17:01:47] Requisição: POST
+[2025-12-16 17:01:47] Dados salvos com sucesso
+[2025-12-16 17:01:51] Requisição: GET
+[2025-12-16 17:05:19] Requisição: GET
+[2025-12-16 17:33:26] Requisição: GET
+[2025-12-16 17:34:17] Requisição: GET
+[2025-12-16 17:35:06] Requisição: POST
+[2025-12-16 17:35:06] Dados salvos com sucesso
+[2025-12-16 17:53:27] Requisição: GET
+[2025-12-16 17:55:16] Requisição: GET
+[2025-12-16 17:55:19] Requisição: GET
+[2025-12-16 17:55:22] Requisição: GET
+[2025-12-16 17:55:26] Requisição: GET
+[2025-12-16 17:57:54] Requisição: GET
+[2025-12-16 17:57:58] Requisição: GET
+[2025-12-16 18:11:23] Requisição: GET
+[2025-12-16 18:12:20] Requisição: GET
+[2025-12-16 18:21:18] Requisição: GET
+[2025-12-17 05:21:34] Requisição: GET
+[2025-12-17 05:41:28] Requisição: GET
+[2025-12-17 06:02:32] Requisição: GET
+[2025-12-17 06:02:36] Requisição: GET
+[2025-12-17 06:18:48] Requisição: GET
+[2025-12-17 06:18:58] Requisição: GET
+[2025-12-17 06:19:00] Requisição: GET
+[2025-12-17 06:19:05] Requisição: GET
+[2025-12-17 06:19:10] Requisição: GET
+[2025-12-17 06:19:12] Requisição: GET
+[2025-12-17 06:19:25] Requisição: GET
+[2025-12-17 07:12:00] Requisição: GET
+[2025-12-17 07:12:32] Requisição: POST
+[2025-12-17 07:12:32] Dados salvos com sucesso
+[2025-12-17 07:13:08] Requisição: POST
+[2025-12-17 07:13:08] Dados salvos com sucesso
+[2025-12-17 07:14:03] Requisição: POST
+[2025-12-17 07:14:03] Dados salvos com sucesso
+[2025-12-17 07:14:11] Requisição: POST
+[2025-12-17 07:14:11] Dados salvos com sucesso
+[2025-12-17 07:15:13] Requisição: POST
+[2025-12-17 07:15:13] Dados salvos com sucesso
+[2025-12-17 07:15:56] Requisição: POST
+[2025-12-17 07:15:56] Dados salvos com sucesso
+[2025-12-17 07:16:03] Requisição: POST
+[2025-12-17 07:16:03] Dados salvos com sucesso
+[2025-12-17 07:16:08] Requisição: GET
+[2025-12-17 07:16:15] Requisição: GET
+[2025-12-17 07:16:24] Requisição: GET
+[2025-12-17 07:17:44] Requisição: GET
+[2025-12-17 07:17:48] Requisição: GET
+[2025-12-17 07:17:50] Requisição: GET
+[2025-12-17 07:25:19] Requisição: GET
+[2025-12-17 07:25:22] Requisição: GET
+[2025-12-17 07:25:38] Requisição: GET
+[2025-12-17 07:45:19] Requisição: GET
+[2025-12-17 07:45:21] Requisição: GET
+[2025-12-17 07:45:26] Requisição: GET
+[2025-12-17 07:45:31] Requisição: GET
+[2025-12-17 07:45:33] Requisição: GET
+[2025-12-17 07:45:48] Requisição: GET
+[2025-12-17 07:45:57] Requisição: GET
+[2025-12-17 07:47:29] Requisição: GET
+[2025-12-17 07:47:35] Requisição: GET
+[2025-12-17 07:47:36] Requisição: GET
+[2025-12-17 07:47:37] Requisição: GET
+[2025-12-17 07:47:51] Requisição: GET
+[2025-12-17 07:47:53] Requisição: GET
+[2025-12-17 07:50:57] Requisição: GET
+[2025-12-17 07:50:58] Requisição: GET
+[2025-12-17 07:51:04] Requisição: GET
+[2025-12-17 07:51:05] Requisição: GET
+[2025-12-17 07:51:55] Requisição: GET
+[2025-12-17 07:52:00] Requisição: GET
+[2025-12-17 07:52:01] Requisição: GET
+[2025-12-17 07:52:39] Requisição: GET
+[2025-12-17 07:52:41] Requisição: GET
+[2025-12-17 07:54:33] Requisição: GET
+[2025-12-17 07:55:08] Requisição: GET
+[2025-12-17 07:55:13] Requisição: GET
+[2025-12-17 07:55:15] Requisição: GET
+[2025-12-17 07:56:25] Requisição: GET
+[2025-12-17 07:56:32] Requisição: GET
+[2025-12-17 07:56:56] Requisição: GET
+[2025-12-17 07:58:37] Requisição: GET
+[2025-12-17 07:58:46] Requisição: GET
+[2025-12-17 07:59:04] Requisição: GET
+[2025-12-17 07:59:08] Requisição: GET
+[2025-12-17 07:59:16] Requisição: GET
+[2025-12-17 08:03:04] Requisição: GET
+[2025-12-17 08:03:05] Requisição: GET
+[2025-12-17 08:03:10] Requisição: GET
+[2025-12-17 08:03:13] Requisição: GET
+[2025-12-17 08:16:11] Requisição: GET
+[2025-12-17 08:16:13] Requisição: GET
+[2025-12-17 08:16:15] Requisição: GET
+[2025-12-17 08:16:35] Requisição: GET
+[2025-12-17 08:16:56] Requisição: GET
+[2025-12-17 08:23:55] Requisição: GET
+[2025-12-17 08:23:58] Requisição: GET
+[2025-12-17 08:24:18] Requisição: GET
+[2025-12-17 08:26:30] Requisição: GET
+[2025-12-17 08:26:35] Requisição: GET
+[2025-12-17 08:26:43] Requisição: GET
+[2025-12-17 08:48:33] Requisição: GET
+[2025-12-17 08:48:53] Requisição: GET
+[2025-12-17 08:48:57] Requisição: GET
+[2025-12-18 05:41:07] Requisição: GET
+[2025-12-18 06:38:19] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:38:19] Método: POST
+[2025-12-18 06:38:19] IP: 177.197.250.205
+[2025-12-18 06:38:19] Processando POST...
+[2025-12-18 06:38:19] Dados recebidos: 57 bytes
+[2025-12-18 06:38:19] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:38:19] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:38:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:38:20] Método: GET
+[2025-12-18 06:38:20] IP: 177.197.250.205
+[2025-12-18 06:38:20] Processando GET...
+[2025-12-18 06:38:20] ✅ Arquivo lido com sucesso. Bytes: 57
+[2025-12-18 06:38:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:38:20] Método: GET
+[2025-12-18 06:38:20] IP: 177.197.250.205
+[2025-12-18 06:38:20] Processando GET...
+[2025-12-18 06:38:20] ✅ Arquivo lido com sucesso. Bytes: 57
+[2025-12-18 06:38:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:38:30] Método: POST
+[2025-12-18 06:38:30] IP: 177.197.250.205
+[2025-12-18 06:38:30] Processando POST...
+[2025-12-18 06:38:30] Dados recebidos: 57 bytes
+[2025-12-18 06:38:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:38:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:38:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:38:30] Método: POST
+[2025-12-18 06:38:30] IP: 177.197.250.205
+[2025-12-18 06:38:30] Processando POST...
+[2025-12-18 06:38:30] Dados recebidos: 57 bytes
+[2025-12-18 06:38:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:38:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:38:40] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:38:40] Método: POST
+[2025-12-18 06:38:40] IP: 177.197.250.205
+[2025-12-18 06:38:40] Processando POST...
+[2025-12-18 06:38:40] Dados recebidos: 57 bytes
+[2025-12-18 06:38:40] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:38:40] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:38:40] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:38:40] Método: POST
+[2025-12-18 06:38:40] IP: 177.197.250.205
+[2025-12-18 06:38:40] Processando POST...
+[2025-12-18 06:38:40] Dados recebidos: 57 bytes
+[2025-12-18 06:38:40] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:38:40] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:38:51] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:38:51] Método: POST
+[2025-12-18 06:38:51] IP: 177.197.250.205
+[2025-12-18 06:38:51] Processando POST...
+[2025-12-18 06:38:51] Dados recebidos: 57 bytes
+[2025-12-18 06:38:51] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:38:51] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:38:51] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:38:51] Método: POST
+[2025-12-18 06:38:51] IP: 177.197.250.205
+[2025-12-18 06:38:51] Processando POST...
+[2025-12-18 06:38:51] Dados recebidos: 57 bytes
+[2025-12-18 06:38:51] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:38:51] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:39:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:39:00] Método: POST
+[2025-12-18 06:39:00] IP: 177.197.250.205
+[2025-12-18 06:39:00] Processando POST...
+[2025-12-18 06:39:00] Dados recebidos: 57 bytes
+[2025-12-18 06:39:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:39:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:39:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:39:00] Método: POST
+[2025-12-18 06:39:00] IP: 177.197.250.205
+[2025-12-18 06:39:00] Processando POST...
+[2025-12-18 06:39:00] Dados recebidos: 57 bytes
+[2025-12-18 06:39:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:39:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:39:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:39:10] Método: POST
+[2025-12-18 06:39:10] IP: 177.197.250.205
+[2025-12-18 06:39:10] Processando POST...
+[2025-12-18 06:39:10] Dados recebidos: 57 bytes
+[2025-12-18 06:39:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:39:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:39:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:39:10] Método: POST
+[2025-12-18 06:39:10] IP: 177.197.250.205
+[2025-12-18 06:39:10] Processando POST...
+[2025-12-18 06:39:10] Dados recebidos: 57 bytes
+[2025-12-18 06:39:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:39:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:39:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:39:20] Método: POST
+[2025-12-18 06:39:20] IP: 177.197.250.205
+[2025-12-18 06:39:20] Processando POST...
+[2025-12-18 06:39:20] Dados recebidos: 57 bytes
+[2025-12-18 06:39:20] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:39:20] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:39:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:39:20] Método: POST
+[2025-12-18 06:39:20] IP: 177.197.250.205
+[2025-12-18 06:39:20] Processando POST...
+[2025-12-18 06:39:20] Dados recebidos: 57 bytes
+[2025-12-18 06:39:20] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:39:20] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:39:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:39:30] Método: POST
+[2025-12-18 06:39:30] IP: 177.197.250.205
+[2025-12-18 06:39:30] Processando POST...
+[2025-12-18 06:39:30] Dados recebidos: 57 bytes
+[2025-12-18 06:39:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:39:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:39:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:39:30] Método: POST
+[2025-12-18 06:39:30] IP: 177.197.250.205
+[2025-12-18 06:39:30] Processando POST...
+[2025-12-18 06:39:30] Dados recebidos: 57 bytes
+[2025-12-18 06:39:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:39:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:40:13] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:40:13] Método: POST
+[2025-12-18 06:40:13] IP: 177.197.250.205
+[2025-12-18 06:40:13] Processando POST...
+[2025-12-18 06:40:13] Dados recebidos: 57 bytes
+[2025-12-18 06:40:13] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:40:13] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:40:13] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:40:13] Método: POST
+[2025-12-18 06:40:13] IP: 177.197.250.205
+[2025-12-18 06:40:13] Processando POST...
+[2025-12-18 06:40:13] Dados recebidos: 57 bytes
+[2025-12-18 06:40:13] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:40:13] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:40:45] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:40:45] Método: POST
+[2025-12-18 06:40:45] IP: 177.197.250.205
+[2025-12-18 06:40:45] Processando POST...
+[2025-12-18 06:40:45] Dados recebidos: 57 bytes
+[2025-12-18 06:40:45] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:40:45] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:40:45] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:40:45] Método: POST
+[2025-12-18 06:40:45] IP: 177.197.250.205
+[2025-12-18 06:40:45] Processando POST...
+[2025-12-18 06:40:45] Dados recebidos: 57 bytes
+[2025-12-18 06:40:45] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:40:45] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:40:50] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:40:50] Método: POST
+[2025-12-18 06:40:50] IP: 177.197.250.205
+[2025-12-18 06:40:50] Processando POST...
+[2025-12-18 06:40:50] Dados recebidos: 57 bytes
+[2025-12-18 06:40:50] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:40:50] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:40:50] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:40:50] Método: POST
+[2025-12-18 06:40:50] IP: 177.197.250.205
+[2025-12-18 06:40:50] Processando POST...
+[2025-12-18 06:40:50] Dados recebidos: 57 bytes
+[2025-12-18 06:40:50] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:40:50] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:00] Método: POST
+[2025-12-18 06:41:00] IP: 177.197.250.205
+[2025-12-18 06:41:00] Processando POST...
+[2025-12-18 06:41:00] Dados recebidos: 57 bytes
+[2025-12-18 06:41:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:00] Método: POST
+[2025-12-18 06:41:00] IP: 177.197.250.205
+[2025-12-18 06:41:00] Processando POST...
+[2025-12-18 06:41:00] Dados recebidos: 57 bytes
+[2025-12-18 06:41:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:10] Método: POST
+[2025-12-18 06:41:10] IP: 177.197.250.205
+[2025-12-18 06:41:10] Processando POST...
+[2025-12-18 06:41:10] Dados recebidos: 57 bytes
+[2025-12-18 06:41:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:10] Método: POST
+[2025-12-18 06:41:10] IP: 177.197.250.205
+[2025-12-18 06:41:10] Processando POST...
+[2025-12-18 06:41:10] Dados recebidos: 57 bytes
+[2025-12-18 06:41:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:20] Método: POST
+[2025-12-18 06:41:20] IP: 177.197.250.205
+[2025-12-18 06:41:20] Processando POST...
+[2025-12-18 06:41:20] Dados recebidos: 57 bytes
+[2025-12-18 06:41:20] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:20] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:20] Método: POST
+[2025-12-18 06:41:20] IP: 177.197.250.205
+[2025-12-18 06:41:20] Processando POST...
+[2025-12-18 06:41:20] Dados recebidos: 57 bytes
+[2025-12-18 06:41:20] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:20] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:30] Método: POST
+[2025-12-18 06:41:30] IP: 177.197.250.205
+[2025-12-18 06:41:30] Processando POST...
+[2025-12-18 06:41:30] Dados recebidos: 57 bytes
+[2025-12-18 06:41:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:30] Método: POST
+[2025-12-18 06:41:30] IP: 177.197.250.205
+[2025-12-18 06:41:30] Processando POST...
+[2025-12-18 06:41:30] Dados recebidos: 57 bytes
+[2025-12-18 06:41:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:40] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:40] Método: POST
+[2025-12-18 06:41:40] IP: 177.197.250.205
+[2025-12-18 06:41:40] Processando POST...
+[2025-12-18 06:41:40] Dados recebidos: 57 bytes
+[2025-12-18 06:41:40] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:40] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:40] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:40] Método: POST
+[2025-12-18 06:41:40] IP: 177.197.250.205
+[2025-12-18 06:41:40] Processando POST...
+[2025-12-18 06:41:40] Dados recebidos: 57 bytes
+[2025-12-18 06:41:40] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:40] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:50] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:50] Método: POST
+[2025-12-18 06:41:50] IP: 177.197.250.205
+[2025-12-18 06:41:50] Processando POST...
+[2025-12-18 06:41:50] Dados recebidos: 57 bytes
+[2025-12-18 06:41:50] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:50] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:41:50] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:41:50] Método: POST
+[2025-12-18 06:41:50] IP: 177.197.250.205
+[2025-12-18 06:41:50] Processando POST...
+[2025-12-18 06:41:50] Dados recebidos: 57 bytes
+[2025-12-18 06:41:50] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:41:50] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:00] Método: POST
+[2025-12-18 06:42:00] IP: 177.197.250.205
+[2025-12-18 06:42:00] Processando POST...
+[2025-12-18 06:42:00] Dados recebidos: 57 bytes
+[2025-12-18 06:42:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:00] Método: POST
+[2025-12-18 06:42:00] IP: 177.197.250.205
+[2025-12-18 06:42:00] Processando POST...
+[2025-12-18 06:42:00] Dados recebidos: 57 bytes
+[2025-12-18 06:42:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:10] Método: POST
+[2025-12-18 06:42:10] IP: 177.197.250.205
+[2025-12-18 06:42:10] Processando POST...
+[2025-12-18 06:42:10] Dados recebidos: 57 bytes
+[2025-12-18 06:42:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:10] Método: POST
+[2025-12-18 06:42:10] IP: 177.197.250.205
+[2025-12-18 06:42:10] Processando POST...
+[2025-12-18 06:42:10] Dados recebidos: 57 bytes
+[2025-12-18 06:42:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:20] Método: POST
+[2025-12-18 06:42:20] IP: 177.197.250.205
+[2025-12-18 06:42:20] Processando POST...
+[2025-12-18 06:42:20] Dados recebidos: 57 bytes
+[2025-12-18 06:42:20] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:20] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:20] Método: POST
+[2025-12-18 06:42:20] IP: 177.197.250.205
+[2025-12-18 06:42:20] Processando POST...
+[2025-12-18 06:42:20] Dados recebidos: 57 bytes
+[2025-12-18 06:42:20] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:20] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:30] Método: POST
+[2025-12-18 06:42:30] IP: 177.197.250.205
+[2025-12-18 06:42:30] Processando POST...
+[2025-12-18 06:42:30] Dados recebidos: 57 bytes
+[2025-12-18 06:42:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:30] Método: POST
+[2025-12-18 06:42:30] IP: 177.197.250.205
+[2025-12-18 06:42:30] Processando POST...
+[2025-12-18 06:42:30] Dados recebidos: 57 bytes
+[2025-12-18 06:42:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:40] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:40] Método: POST
+[2025-12-18 06:42:40] IP: 177.197.250.205
+[2025-12-18 06:42:40] Processando POST...
+[2025-12-18 06:42:40] Dados recebidos: 57 bytes
+[2025-12-18 06:42:40] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:40] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:40] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:40] Método: POST
+[2025-12-18 06:42:40] IP: 177.197.250.205
+[2025-12-18 06:42:40] Processando POST...
+[2025-12-18 06:42:40] Dados recebidos: 57 bytes
+[2025-12-18 06:42:40] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:40] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:50] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:50] Método: POST
+[2025-12-18 06:42:50] IP: 177.197.250.205
+[2025-12-18 06:42:50] Processando POST...
+[2025-12-18 06:42:50] Dados recebidos: 57 bytes
+[2025-12-18 06:42:50] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:50] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:42:50] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:42:50] Método: POST
+[2025-12-18 06:42:50] IP: 177.197.250.205
+[2025-12-18 06:42:50] Processando POST...
+[2025-12-18 06:42:50] Dados recebidos: 57 bytes
+[2025-12-18 06:42:50] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:42:50] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:00] Método: POST
+[2025-12-18 06:43:00] IP: 177.197.250.205
+[2025-12-18 06:43:00] Processando POST...
+[2025-12-18 06:43:00] Dados recebidos: 57 bytes
+[2025-12-18 06:43:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:00] Método: POST
+[2025-12-18 06:43:00] IP: 177.197.250.205
+[2025-12-18 06:43:00] Processando POST...
+[2025-12-18 06:43:00] Dados recebidos: 57 bytes
+[2025-12-18 06:43:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:10] Método: POST
+[2025-12-18 06:43:10] IP: 177.197.250.205
+[2025-12-18 06:43:10] Processando POST...
+[2025-12-18 06:43:10] Dados recebidos: 57 bytes
+[2025-12-18 06:43:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:10] Método: POST
+[2025-12-18 06:43:10] IP: 177.197.250.205
+[2025-12-18 06:43:10] Processando POST...
+[2025-12-18 06:43:10] Dados recebidos: 57 bytes
+[2025-12-18 06:43:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:20] Método: POST
+[2025-12-18 06:43:20] IP: 177.197.250.205
+[2025-12-18 06:43:20] Processando POST...
+[2025-12-18 06:43:20] Dados recebidos: 57 bytes
+[2025-12-18 06:43:20] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:20] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:20] Método: POST
+[2025-12-18 06:43:20] IP: 177.197.250.205
+[2025-12-18 06:43:20] Processando POST...
+[2025-12-18 06:43:20] Dados recebidos: 57 bytes
+[2025-12-18 06:43:20] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:20] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:30] Método: POST
+[2025-12-18 06:43:30] IP: 177.197.250.205
+[2025-12-18 06:43:30] Processando POST...
+[2025-12-18 06:43:30] Dados recebidos: 57 bytes
+[2025-12-18 06:43:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:30] Método: POST
+[2025-12-18 06:43:30] IP: 177.197.250.205
+[2025-12-18 06:43:30] Processando POST...
+[2025-12-18 06:43:30] Dados recebidos: 57 bytes
+[2025-12-18 06:43:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:40] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:40] Método: POST
+[2025-12-18 06:43:40] IP: 177.197.250.205
+[2025-12-18 06:43:40] Processando POST...
+[2025-12-18 06:43:40] Dados recebidos: 57 bytes
+[2025-12-18 06:43:40] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:40] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:40] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:40] Método: POST
+[2025-12-18 06:43:40] IP: 177.197.250.205
+[2025-12-18 06:43:40] Processando POST...
+[2025-12-18 06:43:40] Dados recebidos: 57 bytes
+[2025-12-18 06:43:40] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:40] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:50] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:50] Método: POST
+[2025-12-18 06:43:50] IP: 177.197.250.205
+[2025-12-18 06:43:50] Processando POST...
+[2025-12-18 06:43:50] Dados recebidos: 57 bytes
+[2025-12-18 06:43:50] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:50] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:43:50] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:43:50] Método: POST
+[2025-12-18 06:43:50] IP: 177.197.250.205
+[2025-12-18 06:43:50] Processando POST...
+[2025-12-18 06:43:50] Dados recebidos: 57 bytes
+[2025-12-18 06:43:50] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:43:50] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:00] Método: POST
+[2025-12-18 06:44:00] IP: 177.197.250.205
+[2025-12-18 06:44:00] Processando POST...
+[2025-12-18 06:44:00] Dados recebidos: 57 bytes
+[2025-12-18 06:44:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:00] Método: POST
+[2025-12-18 06:44:00] IP: 177.197.250.205
+[2025-12-18 06:44:00] Processando POST...
+[2025-12-18 06:44:00] Dados recebidos: 57 bytes
+[2025-12-18 06:44:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:10] Método: POST
+[2025-12-18 06:44:10] IP: 177.197.250.205
+[2025-12-18 06:44:10] Processando POST...
+[2025-12-18 06:44:10] Dados recebidos: 57 bytes
+[2025-12-18 06:44:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:10] Método: POST
+[2025-12-18 06:44:10] IP: 177.197.250.205
+[2025-12-18 06:44:10] Processando POST...
+[2025-12-18 06:44:10] Dados recebidos: 57 bytes
+[2025-12-18 06:44:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:20] Método: POST
+[2025-12-18 06:44:20] IP: 177.197.250.205
+[2025-12-18 06:44:20] Processando POST...
+[2025-12-18 06:44:20] Dados recebidos: 57 bytes
+[2025-12-18 06:44:20] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:20] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:20] Método: POST
+[2025-12-18 06:44:20] IP: 177.197.250.205
+[2025-12-18 06:44:20] Processando POST...
+[2025-12-18 06:44:20] Dados recebidos: 57 bytes
+[2025-12-18 06:44:20] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:20] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:30] Método: POST
+[2025-12-18 06:44:30] IP: 177.197.250.205
+[2025-12-18 06:44:30] Processando POST...
+[2025-12-18 06:44:30] Dados recebidos: 57 bytes
+[2025-12-18 06:44:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:30] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:30] Método: POST
+[2025-12-18 06:44:30] IP: 177.197.250.205
+[2025-12-18 06:44:30] Processando POST...
+[2025-12-18 06:44:30] Dados recebidos: 57 bytes
+[2025-12-18 06:44:30] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:30] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:40] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:40] Método: POST
+[2025-12-18 06:44:40] IP: 177.197.250.205
+[2025-12-18 06:44:40] Processando POST...
+[2025-12-18 06:44:40] Dados recebidos: 57 bytes
+[2025-12-18 06:44:40] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:40] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:40] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:40] Método: POST
+[2025-12-18 06:44:40] IP: 177.197.250.205
+[2025-12-18 06:44:40] Processando POST...
+[2025-12-18 06:44:40] Dados recebidos: 57 bytes
+[2025-12-18 06:44:40] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:40] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:50] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:50] Método: POST
+[2025-12-18 06:44:50] IP: 177.197.250.205
+[2025-12-18 06:44:50] Processando POST...
+[2025-12-18 06:44:50] Dados recebidos: 57 bytes
+[2025-12-18 06:44:50] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:50] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:44:50] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:44:50] Método: POST
+[2025-12-18 06:44:50] IP: 177.197.250.205
+[2025-12-18 06:44:50] Processando POST...
+[2025-12-18 06:44:50] Dados recebidos: 57 bytes
+[2025-12-18 06:44:50] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:44:50] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:45:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:00] Método: POST
+[2025-12-18 06:45:00] IP: 177.197.250.205
+[2025-12-18 06:45:00] Processando POST...
+[2025-12-18 06:45:00] Dados recebidos: 57 bytes
+[2025-12-18 06:45:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:45:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:45:00] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:00] Método: POST
+[2025-12-18 06:45:00] IP: 177.197.250.205
+[2025-12-18 06:45:00] Processando POST...
+[2025-12-18 06:45:00] Dados recebidos: 57 bytes
+[2025-12-18 06:45:00] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:45:00] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:45:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:10] Método: POST
+[2025-12-18 06:45:10] IP: 177.197.250.205
+[2025-12-18 06:45:10] Processando POST...
+[2025-12-18 06:45:10] Dados recebidos: 57 bytes
+[2025-12-18 06:45:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:45:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:45:10] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:10] Método: POST
+[2025-12-18 06:45:10] IP: 177.197.250.205
+[2025-12-18 06:45:10] Processando POST...
+[2025-12-18 06:45:10] Dados recebidos: 57 bytes
+[2025-12-18 06:45:10] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:45:10] ✅ Arquivo salvo com sucesso. Bytes: 57
+[2025-12-18 06:45:13] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:13] Método: POST
+[2025-12-18 06:45:13] IP: 177.197.250.205
+[2025-12-18 06:45:13] Processando POST...
+[2025-12-18 06:45:13] Dados recebidos: 172 bytes
+[2025-12-18 06:45:13] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:45:13] ✅ Arquivo salvo com sucesso. Bytes: 172
+[2025-12-18 06:45:17] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:17] Método: POST
+[2025-12-18 06:45:17] IP: 177.197.250.205
+[2025-12-18 06:45:17] Processando POST...
+[2025-12-18 06:45:17] Dados recebidos: 172 bytes
+[2025-12-18 06:45:17] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:45:17] ✅ Arquivo salvo com sucesso. Bytes: 172
+[2025-12-18 06:45:18] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:18] Método: GET
+[2025-12-18 06:45:18] IP: 177.197.250.205
+[2025-12-18 06:45:18] Processando GET...
+[2025-12-18 06:45:18] ✅ Arquivo lido com sucesso. Bytes: 172
+[2025-12-18 06:45:18] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:18] Método: GET
+[2025-12-18 06:45:18] IP: 177.197.250.205
+[2025-12-18 06:45:18] Processando GET...
+[2025-12-18 06:45:18] ✅ Arquivo lido com sucesso. Bytes: 172
+[2025-12-18 06:45:20] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:20] Método: POST
+[2025-12-18 06:45:20] IP: 177.197.250.205
+[2025-12-18 06:45:20] Processando POST...
+[2025-12-18 06:45:20] Dados recebidos: 172 bytes
+[2025-12-18 06:45:20] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:45:20] ✅ Arquivo salvo com sucesso. Bytes: 172
+[2025-12-18 06:45:24] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:24] Método: GET
+[2025-12-18 06:45:24] IP: 177.197.250.205
+[2025-12-18 06:45:24] Processando GET...
+[2025-12-18 06:45:24] ✅ Arquivo lido com sucesso. Bytes: 172
+[2025-12-18 06:45:34] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:34] Método: POST
+[2025-12-18 06:45:34] IP: 177.197.250.205
+[2025-12-18 06:45:34] Processando POST...
+[2025-12-18 06:45:34] Dados recebidos: 172 bytes
+[2025-12-18 06:45:34] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:45:34] ✅ Arquivo salvo com sucesso. Bytes: 172
+[2025-12-18 06:45:44] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:44] Método: POST
+[2025-12-18 06:45:44] IP: 177.197.250.205
+[2025-12-18 06:45:44] Processando POST...
+[2025-12-18 06:45:44] Dados recebidos: 172 bytes
+[2025-12-18 06:45:44] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:45:44] ✅ Arquivo salvo com sucesso. Bytes: 172
+[2025-12-18 06:45:53] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:45:53] Método: POST
+[2025-12-18 06:45:53] IP: 177.197.250.205
+[2025-12-18 06:45:53] Processando POST...
+[2025-12-18 06:45:53] Dados recebidos: 172 bytes
+[2025-12-18 06:45:53] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:45:53] ✅ Arquivo salvo com sucesso. Bytes: 172
+[2025-12-18 06:46:03] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:46:03] Método: POST
+[2025-12-18 06:46:03] IP: 177.197.250.205
+[2025-12-18 06:46:03] Processando POST...
+[2025-12-18 06:46:03] Dados recebidos: 172 bytes
+[2025-12-18 06:46:03] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:46:03] ✅ Arquivo salvo com sucesso. Bytes: 172
+[2025-12-18 06:46:14] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:46:14] Método: POST
+[2025-12-18 06:46:14] IP: 177.197.250.205
+[2025-12-18 06:46:14] Processando POST...
+[2025-12-18 06:46:14] Dados recebidos: 172 bytes
+[2025-12-18 06:46:14] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:46:14] ✅ Arquivo salvo com sucesso. Bytes: 172
+[2025-12-18 06:46:23] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:46:23] Método: POST
+[2025-12-18 06:46:23] IP: 177.197.250.205
+[2025-12-18 06:46:23] Processando POST...
+[2025-12-18 06:46:23] Dados recebidos: 172 bytes
+[2025-12-18 06:46:23] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:46:23] ✅ Arquivo salvo com sucesso. Bytes: 172
+[2025-12-18 06:46:27] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:46:27] Método: POST
+[2025-12-18 06:46:27] IP: 177.197.250.205
+[2025-12-18 06:46:27] Processando POST...
+[2025-12-18 06:46:27] Dados recebidos: 288 bytes
+[2025-12-18 06:46:27] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:46:27] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:46:31] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:46:31] Método: POST
+[2025-12-18 06:46:31] IP: 177.197.250.205
+[2025-12-18 06:46:31] Processando POST...
+[2025-12-18 06:46:31] Dados recebidos: 288 bytes
+[2025-12-18 06:46:31] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:46:31] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:46:32] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:46:32] Método: GET
+[2025-12-18 06:46:32] IP: 177.197.250.205
+[2025-12-18 06:46:32] Processando GET...
+[2025-12-18 06:46:32] ✅ Arquivo lido com sucesso. Bytes: 288
+[2025-12-18 06:46:32] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:46:32] Método: GET
+[2025-12-18 06:46:32] IP: 177.197.250.205
+[2025-12-18 06:46:32] Processando GET...
+[2025-12-18 06:46:32] ✅ Arquivo lido com sucesso. Bytes: 288
+[2025-12-18 06:46:42] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:46:42] Método: POST
+[2025-12-18 06:46:42] IP: 177.197.250.205
+[2025-12-18 06:46:42] Processando POST...
+[2025-12-18 06:46:42] Dados recebidos: 288 bytes
+[2025-12-18 06:46:42] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:46:42] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:46:42] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:46:42] Método: POST
+[2025-12-18 06:46:42] IP: 177.197.250.205
+[2025-12-18 06:46:42] Processando POST...
+[2025-12-18 06:46:42] Dados recebidos: 288 bytes
+[2025-12-18 06:46:42] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:46:42] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:46:52] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:46:52] Método: POST
+[2025-12-18 06:46:52] IP: 177.197.250.205
+[2025-12-18 06:46:52] Processando POST...
+[2025-12-18 06:46:52] Dados recebidos: 288 bytes
+[2025-12-18 06:46:52] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:46:52] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:46:52] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:46:52] Método: POST
+[2025-12-18 06:46:52] IP: 177.197.250.205
+[2025-12-18 06:46:52] Processando POST...
+[2025-12-18 06:46:52] Dados recebidos: 288 bytes
+[2025-12-18 06:46:52] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:46:52] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:47:02] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:47:02] Método: POST
+[2025-12-18 06:47:02] IP: 177.197.250.205
+[2025-12-18 06:47:02] Processando POST...
+[2025-12-18 06:47:02] Dados recebidos: 288 bytes
+[2025-12-18 06:47:02] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:47:02] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:47:02] Método: POST
+[2025-12-18 06:47:02] IP: 177.197.250.205
+[2025-12-18 06:47:02] Processando POST...
+[2025-12-18 06:47:02] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:47:02] Dados recebidos: 288 bytes
+[2025-12-18 06:47:02] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:47:02] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:47:12] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:47:12] Método: POST
+[2025-12-18 06:47:12] IP: 177.197.250.205
+[2025-12-18 06:47:12] Processando POST...
+[2025-12-18 06:47:12] Dados recebidos: 288 bytes
+[2025-12-18 06:47:12] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:47:12] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:47:12] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:47:12] Método: POST
+[2025-12-18 06:47:12] IP: 177.197.250.205
+[2025-12-18 06:47:12] Processando POST...
+[2025-12-18 06:47:12] Dados recebidos: 288 bytes
+[2025-12-18 06:47:12] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:47:12] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:47:22] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:47:22] Método: POST
+[2025-12-18 06:47:22] IP: 177.197.250.205
+[2025-12-18 06:47:22] Processando POST...
+[2025-12-18 06:47:22] Dados recebidos: 288 bytes
+[2025-12-18 06:47:22] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:47:22] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:47:22] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:47:22] Método: POST
+[2025-12-18 06:47:22] IP: 177.197.250.205
+[2025-12-18 06:47:22] Processando POST...
+[2025-12-18 06:47:22] Dados recebidos: 288 bytes
+[2025-12-18 06:47:22] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:47:22] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:47:32] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:47:32] Método: POST
+[2025-12-18 06:47:32] IP: 177.197.250.205
+[2025-12-18 06:47:32] Processando POST...
+[2025-12-18 06:47:32] Dados recebidos: 288 bytes
+[2025-12-18 06:47:32] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:47:32] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:47:32] Método: POST
+[2025-12-18 06:47:32] IP: 177.197.250.205
+[2025-12-18 06:47:32] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:47:32] Processando POST...
+[2025-12-18 06:47:32] Dados recebidos: 288 bytes
+[2025-12-18 06:47:32] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:47:32] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:48:13] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:48:13] Método: POST
+[2025-12-18 06:48:13] IP: 177.197.250.205
+[2025-12-18 06:48:13] Processando POST...
+[2025-12-18 06:48:13] Dados recebidos: 288 bytes
+[2025-12-18 06:48:13] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:48:13] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:48:13] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:48:13] Método: POST
+[2025-12-18 06:48:13] IP: 177.197.250.205
+[2025-12-18 06:48:13] Processando POST...
+[2025-12-18 06:48:13] Dados recebidos: 288 bytes
+[2025-12-18 06:48:13] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:48:13] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:49:13] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:49:13] Método: POST
+[2025-12-18 06:49:13] IP: 177.197.250.205
+[2025-12-18 06:49:13] Processando POST...
+[2025-12-18 06:49:13] Dados recebidos: 288 bytes
+[2025-12-18 06:49:13] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:49:13] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:49:14] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:49:14] Método: POST
+[2025-12-18 06:49:14] IP: 177.197.250.205
+[2025-12-18 06:49:14] Processando POST...
+[2025-12-18 06:49:14] Dados recebidos: 288 bytes
+[2025-12-18 06:49:14] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:49:14] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:49:37] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:49:37] Método: GET
+[2025-12-18 06:49:37] IP: 177.197.250.205
+[2025-12-18 06:49:37] Processando GET...
+[2025-12-18 06:49:37] ✅ Arquivo lido com sucesso. Bytes: 288
+[2025-12-18 06:50:13] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:50:13] Método: POST
+[2025-12-18 06:50:13] IP: 177.197.250.205
+[2025-12-18 06:50:13] Processando POST...
+[2025-12-18 06:50:13] Dados recebidos: 288 bytes
+[2025-12-18 06:50:13] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:50:13] ✅ Arquivo salvo com sucesso. Bytes: 288
+[2025-12-18 06:50:13] === REQUISIÇÃO RECEBIDA ===
+[2025-12-18 06:50:13] Método: POST
+[2025-12-18 06:50:13] IP: 177.197.250.205
+[2025-12-18 06:50:13] Processando POST...
+[2025-12-18 06:50:13] Dados recebidos: 288 bytes
+[2025-12-18 06:50:13] JSON válido. Tentando salvar em: /home/vol10_2/infinityfree.com/if0_40697943/htdocs/dados.json
+[2025-12-18 06:50:13] ✅ Arquivo salvo com sucesso. Bytes: 288

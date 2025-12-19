@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta name="theme-color" content="#1a4d99">
+    <meta name="description" content="Sistema de Locação MTZ Eventos">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="MTZ Locacao">
+    
+    <link rel="manifest" href="data:application/manifest+json,{%22name%22:%22MTZ%20Eventos%20Locacao%22,%22short_name%22:%22MTZ%20Locacao%22,%22start_url%22:%22./mtz-pwa-app.html%22,%22scope%22:%22./mtz-pwa-app.html%22,%22display%22:%22standalone%22,%22orientation%22:%22portrait%22,%22background_color%22:%22%23fcfcf9%22,%22theme_color%22:%221a4d99%22,%22icons%22:[{%22src%22:%22https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d21431b9-a51c-43ff-8d96-ce69a29476bf%22,%22sizes%22:%22192x192%22,%22type%22:%22image/png%22}]}">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d21431b9-a51c-43ff-8d96-ce69a29476bf">
+    <link rel="apple-touch-icon" href="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d21431b9-a51c-43ff-8d96-ce69a29476bf">
+    <link rel="shortcut icon" href="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d21431b9-a51c-43ff-8d96-ce69a29476bf">
+    
+    <title>MTZ Eventos - Locacao</title>
+    
+    <script async defer src="https://accounts.google.com/gsi/client"></script>
+
+    <style>
+        :root {
+            --primary: #1a4d99;
+            --bg: #fcfcf9;
+            --surface: #ffffff;
+            --text: #134252;
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        
+        header {
+            background: var(--surface);
+            border-bottom: 1px solid #ddd;
+            padding: 20px 0;
+            margin-bottom: 30px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        header img {
+            height: 50px;
+            width: auto;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+            color: var(--primary);
+        }
+
+        .install-banner {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a6f);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 8px 24px rgba(255, 107, 107, 0.3);
+            animation: slideDown 0.4s ease;
+        }
+
+        .install-banner.hide { display: none; }
+
+        .install-banner-left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 1;
+        }
+
+        .install-banner-emoji {
+            font-size: 40px;
+            animation: bounce 1s infinite;
+        }
+
+        .install-banner-text h3 {
+            margin: 0 0 5px 0;
+            font-size: 18px;
+        }
+
+        .install-banner-text p {
+            margin: 0;
+            font-size: 13px;
+            opacity: 0.9;
+        }
+
+        .install-banner button {
+            background: white;
+            color: #ff6b6b;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 200ms;
+            white-space: nowrap;
+        }
+
+        .install-banner button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .install-banner .close-btn {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 8px 12px;
+            margin-left: 10px;
+            font-size: 18px;
+        }
+
+        .install-modal-bg {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .install-modal-bg.show {
+            display: flex;
+        }
+
+        .install-modal {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            max-width: 500px;
+            width: 90%;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+            text-align: center;
+            animation: popIn 0.4s ease;
+        }
+
+        .install-modal-emoji {
+            font-size: 80px;
+            margin-bottom: 20px;
+            display: block;
+            animation: bounce 1s infinite;
+        }
+
+        .install-modal h2 {
+            color: var(--primary);
+            font-size: 32px;
+            margin: 0 0 15px 0;
+        }
+
+        .install-modal p {
+            color: #666;
+            font-size: 16px;
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+
+        .install-modal-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .install-modal button {
+            padding: 16px 20px;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 200ms;
+        }
+
+        .install-modal .btn-instalar {
+            background: linear-gradient(135deg, var(--primary), #2d6bb4);
+            color: white;
+            box-shadow: 0 6px 20px rgba(26, 77, 153, 0.3);
+        }
+
+        .install-modal .btn-instalar:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(26, 77, 153, 0.4);
+        }
+
+        .install-modal .btn-depois {
+            background: #f0f0f0;
+            color: #333;
+        }
+
+        .install-modal .btn-depois:hover {
+            background: #e0e0e0;
+        }
+
+        .install-guide {
+            background: #e3f2fd;
+            border-left: 4px solid var(--primary);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            display: none;
+        }
+
+        .install-guide.show {
+            display: block;
+        }
+
+        .install-guide h3 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+
+        .install-guide ol {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+
+        .install-guide li {
+            margin: 8px 0;
+            font-size: 14px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 200ms;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #163d7a;
+        }
+
+        .btn-secondary {
+            background: #f0f0f0;
+            color: var(--text);
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #ddd;
+            overflow-x: auto;
+        }
+
+        .tab-btn {
+            padding: 12px 20px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 500;
+            color: #999;
+            border-bottom: 3px solid transparent;
+            white-space: nowrap;
+        }
+
+        .tab-btn.active {
+            color: var(--primary);
+            border-bottom-color: var(--primary);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+        }
+
+        .table th, .table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .table th {
+            background: #f5f5f5;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: var(--surface);
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .stat-card h3 {
+            margin: 0 0 8px 0;
+            font-size: 32px;
+            color: var(--primary);
+        }
+
+        .stat-card p {
+            margin: 0;
+            font-size: 13px;
+            color: #666;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        @keyframes popIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @media (max-width: 768px) {
+            .form-row { grid-template-columns: 1fr; }
+            .install-banner { flex-direction: column; text-align: center; gap: 15px; }
+            .install-banner-left { flex-direction: column; gap: 10px; }
+            .install-banner button { width: 100%; }
+            header h1 { font-size: 18px; }
+            .install-modal { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="header-left">
+                    <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d21431b9-a51c-43ff-8d96-ce69a29476bf" alt="MTZ">
+                    <h1>MTZ Eventos - Locação</h1>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div id="installBanner" class="install-banner hide">
+            <div class="install-banner-left">
+                <span class="install-banner-emoji">📱</span>
+                <div class="install-banner-text">
+                    <h3>Instalar como App?</h3>
+                    <p>Acesso rápido da tela inicial</p>
+                </div>
+            </div>
+            <button onclick="mostrarModalInstall()">Instalar</button>
+            <button class="close-btn" onclick="fecharBanner()">✕</button>
+        </div>
+
+        <div id="installGuide" class="install-guide">
+            <h3>📱 Como instalar manualmente:</h3>
+            <div id="guideContent"></div>
+        </div>
+
+        <div id="installModalBg" class="install-modal-bg">
+            <div class="install-modal">
+                <span class="install-modal-emoji">📱</span>
+                <h2>Instalar App</h2>
+                <p>Use o MTZ Eventos direto da sua tela inicial!</p>
+                <p style="font-size: 13px; color: #999;">Acesso rápido · Sem navegador · Offline</p>
+                <div class="install-modal-buttons">
+                    <button class="btn-instalar" onclick="instalarAPP()">✅ Instalar Agora</button>
+                    <button class="btn-depois" onclick="fecharModalInstall()">Mais Tarde</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="appContent">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="abrirAba(event, 'dashboard')">📊 Dashboard</button>
+                <button class="tab-btn" onclick="abrirAba(event, 'locadores')">👥 Locadores</button>
+                <button class="tab-btn" onclick="abrirAba(event, 'estoque')">📦 Estoque</button>
+                <button class="tab-btn" onclick="abrirAba(event, 'locacoes')">🔗 Locações</button>
+            </div>
+
+            <div id="dashboard" class="tab-content active">
+                <div class="stats">
+                    <div class="stat-card">
+                        <h3 id="totalLocadores">0</h3>
+                        <p>Locadores</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="totalPecas">0</h3>
+                        <p>Itens</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="totalLocacoes">0</h3>
+                        <p>Locações Ativas</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h2>✨ Sistema Pronto!</h2>
+                    <p>Seu sistema de locação está funcionando.</p>
+                    <p>📱 <strong>Clique em "Instalar" acima</strong> para adicionar como app da tela inicial.</p>
+                </div>
+            </div>
+
+            <div id="locadores" class="tab-content">
+                <div class="card">
+                    <h2>Novo Locador</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nome</label>
+                            <input type="text" id="nomeLocador" placeholder="Nome completo">
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" id="emailLocador" placeholder="email@exemplo.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Telefone</label>
+                        <input type="tel" id="telefoneLocador" placeholder="(11) 99999-9999">
+                    </div>
+                    <button class="btn btn-primary" onclick="adicionarLocador()">Cadastrar</button>
+                </div>
+                <div class="card">
+                    <h2>Locadores</h2>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>Email</th>
+                                <th>Telefone</th>
+                                <th>Ação</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabelaLocadores"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="estoque" class="tab-content">
+                <div class="card">
+                    <h2>Novo Item</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Código</label>
+                            <input type="text" id="codigoPeca" placeholder="ex: P-001">
+                        </div>
+                        <div class="form-group">
+                            <label>Nome</label>
+                            <input type="text" id="nomePeca" placeholder="Nome do item">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Medida</label>
+                            <input type="text" id="medidaPeca" placeholder="ex: 4m">
+                        </div>
+                        <div class="form-group">
+                            <label>Valor/semana</label>
+                            <input type="number" id="valorPeca" placeholder="0.00" step="0.01">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Quantidade</label>
+                        <input type="number" id="quantidadePeca" value="1" min="1">
+                    </div>
+                    <button class="btn btn-primary" onclick="adicionarPeca()">Cadastrar</button>
+                </div>
+                <div class="card">
+                    <h2>Estoque</h2>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Nome</th>
+                                <th>Medida</th>
+                                <th>Valor</th>
+                                <th>Qtd</th>
+                                <th>Ação</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabelaPecas"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="locacoes" class="tab-content">
+                <div class="card">
+                    <h2>Nova Locação</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Locador</label>
+                            <select id="selectLocador"></select>
+                        </div>
+                        <div class="form-group">
+                            <label>Item</label>
+                            <select id="selectPeca"></select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Data Aluguel</label>
+                            <input type="date" id="dataAluguel">
+                        </div>
+                        <div class="form-group">
+                            <label>Data Devolução</label>
+                            <input type="date" id="dataDevolucao">
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="adicionarLocacao()">Registrar</button>
+                </div>
+                <div class="card">
+                    <h2>Locações Ativas</h2>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Locador</th>
+                                <th>Item</th>
+                                <th>Aluguel</th>
+                                <th>Devolução</th>
+                                <th>Ação</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabelaLocacoes"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let locadores = [], pecas = [], locacoes = [];
+        let deferredPrompt = null;
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            document.getElementById('installBanner').classList.remove('hide');
+            mostrarGuiaInstalacao();
+        });
+
+        window.addEventListener('appinstalled', () => {
+            console.log('✅ App instalado!');
+            deferredPrompt = null;
+            document.getElementById('installBanner').classList.add('hide');
+        });
+
+        function mostrarGuiaInstalacao() {
+            const userAgent = navigator.userAgent.toLowerCase();
+            let guia = '';
+
+            if (userAgent.includes('android') && userAgent.includes('chrome')) {
+                guia = `
+                    <ol>
+                        <li>Toque no menu ⋮ (três pontos) no topo direito</li>
+                        <li>Selecione <strong>"Instalar app"</strong></li>
+                        <li>Confirme tocando em <strong>"Instalar"</strong></li>
+                        <li>Pronto! O app aparecerá na tela inicial 🎉</li>
+                    </ol>
+                `;
+            } else if (userAgent.includes('iphone') || userAgent.includes('ipad')) {
+                guia = `
+                    <ol>
+                        <li>Toque em <strong>Compartilhar</strong> (ícone quadrado com seta)</li>
+                        <li>Selecione <strong>"Adicionar à Tela Inicial"</strong></li>
+                        <li>Nomeie o app (ou deixe o padrão)</li>
+                        <li>Toque em <strong>"Adicionar"</strong></li>
+                        <li>O app aparecerá na sua tela inicial 🎉</li>
+                    </ol>
+                `;
+            } else {
+                guia = `
+                    <ol>
+                        <li>Procure pelo ícone de <strong>instalar</strong> na barra de endereço</li>
+                        <li>Ou use o menu ⋮ e procure por <strong>"Instalar"</strong></li>
+                        <li>Confirme a instalação</li>
+                    </ol>
+                `;
+            }
+
+            document.getElementById('guideContent').innerHTML = guia;
+            document.getElementById('installGuide').classList.add('show');
+        }
+
+        function mostrarModalInstall() {
+            document.getElementById('installModalBg').classList.add('show');
+        }
+
+        function fecharModalInstall() {
+            document.getElementById('installModalBg').classList.remove('show');
+        }
+
+        function fecharBanner() {
+            document.getElementById('installBanner').classList.add('hide');
+        }
+
+        function instalarAPP() {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                deferredPrompt.userChoice.then((choiceResult) => {
+                    if (choiceResult.outcome === 'accepted') {
+                        console.log('✅ App instalado com sucesso!');
+                    }
+                    deferredPrompt = null;
+                    fecharModalInstall();
+                });
+            } else {
+                mostrarGuiaInstalacao();
+                alert('Por favor, siga as instruções na seção "Como instalar manualmente"');
+            }
+        }
+
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js').then(
+                reg => console.log('✅ Service Worker registrado'),
+                err => console.log('❌ SW erro:', err)
+            );
+        }
+
+        function abrirAba(event, nome) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+            document.getElementById(nome).classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        function adicionarLocador() {
+            const nome = document.getElementById('nomeLocador').value.trim();
+            const email = document.getElementById('emailLocador').value.trim();
+            const telefone = document.getElementById('telefoneLocador').value.trim();
+            if (!nome || !email || !telefone) { alert('Preencha tudo!'); return; }
+            locadores.push({ id: Date.now(), nome, email, telefone });
+            document.getElementById('nomeLocador').value = '';
+            document.getElementById('emailLocador').value = '';
+            document.getElementById('telefoneLocador').value = '';
+            atualizarDados();
+            alert('✅ Locador cadastrado!');
+        }
+
+        function adicionarPeca() {
+            const codigo = document.getElementById('codigoPeca').value.trim();
+            const nome = document.getElementById('nomePeca').value.trim();
+            const medida = document.getElementById('medidaPeca').value.trim();
+            const valor = parseFloat(document.getElementById('valorPeca').value);
+            const quantidade = parseInt(document.getElementById('quantidadePeca').value);
+            if (!codigo || !nome || !medida || !valor || !quantidade) { alert('Preencha tudo!'); return; }
+            pecas.push({ id: Date.now(), codigo, nome, medida, valor, quantidade });
+            document.getElementById('codigoPeca').value = '';
+            document.getElementById('nomePeca').value = '';
+            document.getElementById('medidaPeca').value = '';
+            document.getElementById('valorPeca').value = '';
+            document.getElementById('quantidadePeca').value = '1';
+            atualizarDados();
+            alert('✅ Item cadastrado!');
+        }
+
+        function adicionarLocacao() {
+            const locadorId = document.getElementById('selectLocador').value;
+            const pecaId = document.getElementById('selectPeca').value;
+            const dataAluguel = document.getElementById('dataAluguel').value;
+            const dataDevolucao = document.getElementById('dataDevolucao').value;
+            if (!locadorId || !pecaId || !dataAluguel || !dataDevolucao) { alert('Preencha tudo!'); return; }
+            locacoes.push({ id: Date.now(), locadorId, pecaId, dataAluguel, dataDevolucao });
+            atualizarDados();
+            alert('✅ Locação registrada!');
+        }
+
+        function deletarLocador(id) {
+            if (confirm('Excluir?')) {
+                locadores = locadores.filter(l => l.id !== id);
+                atualizarDados();
+            }
+        }
+
+        function deletarPeca(id) {
+            if (confirm('Excluir?')) {
+                pecas = pecas.filter(p => p.id !== id);
+                atualizarDados();
+            }
+        }
+
+        function deletarLocacao(id) {
+            if (confirm('Excluir?')) {
+                locacoes = locacoes.filter(l => l.id !== id);
+                atualizarDados();
+            }
+        }
+
+        function atualizarTabelaLocadores() {
+            document.getElementById('tabelaLocadores').innerHTML = locadores.map(l => 
+                `<tr><td>${l.nome}</td><td>${l.email}</td><td>${l.telefone}</td><td><button class="btn btn-secondary" onclick="deletarLocador(${l.id})">❌</button></td></tr>`
+            ).join('') || '<tr><td colspan="4" style="text-align:center;color:#999;">Nenhum locador</td></tr>';
+        }
+
+        function atualizarSelectLocador() {
+            document.getElementById('selectLocador').innerHTML = '<option>Selecione...</option>' + 
+                locadores.map(l => `<option value="${l.id}">${l.nome}</option>`).join('');
+        }
+
+        function atualizarTabelaPecas() {
+            document.getElementById('tabelaPecas').innerHTML = pecas.map(p => 
+                `<tr><td>${p.codigo}</td><td>${p.nome}</td><td>${p.medida}</td><td>R$ ${p.valor.toFixed(2)}</td><td>${p.quantidade}</td><td><button class="btn btn-secondary" onclick="deletarPeca(${p.id})">❌</button></td></tr>`
+            ).join('') || '<tr><td colspan="6" style="text-align:center;color:#999;">Nenhum item</td></tr>';
+        }
+
+        function atualizarSelectPeca() {
+            document.getElementById('selectPeca').innerHTML = '<option>Selecione...</option>' + 
+                pecas.map(p => `<option value="${p.id}">${p.codigo} - ${p.nome}</option>`).join('');
+        }
+
+        function atualizarTabelaLocacoes() {
+            document.getElementById('tabelaLocacoes').innerHTML = locacoes.map(l => {
+                const locador = locadores.find(x => x.id === parseInt(l.locadorId));
+                const peca = pecas.find(x => x.id === parseInt(l.pecaId));
+                return `<tr><td>${locador?.nome}</td><td>${peca?.codigo}</td><td>${l.dataAluguel}</td><td>${l.dataDevolucao}</td><td><button class="btn btn-secondary" onclick="deletarLocacao(${l.id})">❌</button></td></tr>`;
+            }).join('') || '<tr><td colspan="5" style="text-align:center;color:#999;">Nenhuma locação</td></tr>';
+        }
+
+        function atualizarDashboard() {
+            document.getElementById('totalLocadores').textContent = locadores.length;
+            document.getElementById('totalPecas').textContent = pecas.reduce((s, p) => s + p.quantidade, 0);
+            document.getElementById('totalLocacoes').textContent = locacoes.length;
+        }
+
+        function atualizarDados() {
+            localStorage.setItem('mtzDados', JSON.stringify({ locadores, pecas, locacoes }));
+            atualizarTabelaLocadores();
+            atualizarSelectLocador();
+            atualizarTabelaPecas();
+            atualizarSelectPeca();
+            atualizarTabelaLocacoes();
+            atualizarDashboard();
+        }
+
+        window.onload = () => {
+            const dados = localStorage.getItem('mtzDados');
+            if (dados) {
+                const parsed = JSON.parse(dados);
+                locadores = parsed.locadores || [];
+                pecas = parsed.pecas || [];
+                locacoes = parsed.locacoes || [];
+            }
+            document.getElementById('dataAluguel').valueAsDate = new Date();
+            const amanha = new Date();
+            amanha.setDate(amanha.getDate() + 7);
+            document.getElementById('dataDevolucao').valueAsDate = amanha;
+            atualizarDados();
+        };
+    </script>
+</body>
+</html>

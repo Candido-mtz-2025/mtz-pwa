@@ -1,0 +1,47 @@
+{
+  "name": "MTZ Eventos - Locação",
+  "short_name": "MTZ Locação",
+  "description": "Sistema de Locação de Eventos MTZ",
+  "start_url": "./mtz-pwa-app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1a4d99",
+  "background_color": "#fcfcf9",
+  "icons": [
+    {
+      "src": "https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d21431b9-a51c-43ff-8d96-ce69a29476bf",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d21431b9-a51c-43ff-8d96-ce69a29476bf",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d21431b9-a51c-43ff-8d96-ce69a29476bf",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Novo Locador",
+      "short_name": "Locador",
+      "description": "Cadastrar novo locador",
+      "url": "./mtz-pwa-app.html?tab=locadores",
+      "icons": [{ "src": "https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d21431b9-a51c-43ff-8d96-ce69a29476bf", "sizes": "192x192" }]
+    },
+    {
+      "name": "Novo Item",
+      "short_name": "Item",
+      "description": "Cadastrar novo item no estoque",
+      "url": "./mtz-pwa-app.html?tab=estoque",
+      "icons": [{ "src": "https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d21431b9-a51c-43ff-8d96-ce69a29476bf", "sizes": "192x192" }]
+    }
+  ]
+}

@@ -1,0 +1,975 @@
+[2025-12-18 06:59:01] === Requisição recebida ===
+[2025-12-18 06:59:01] Method: POST
+[2025-12-18 06:59:01] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:01] Action: salvar
+[2025-12-18 06:59:01] Action: SALVAR
+[2025-12-18 06:59:01] === Requisição recebida ===
+[2025-12-18 06:59:01] Raw input length: 57
+[2025-12-18 06:59:01] Method: POST
+[2025-12-18 06:59:01] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:01] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:01] Action: salvar
+[2025-12-18 06:59:01] JSON preparado, tamanho: 82
+[2025-12-18 06:59:01] Action: SALVAR
+[2025-12-18 06:59:01] Arquivo de token não encontrado
+[2025-12-18 06:59:01] Raw input length: 57
+[2025-12-18 06:59:01] Nenhum token disponível
+[2025-12-18 06:59:01] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:01] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:01] JSON preparado, tamanho: 82
+[2025-12-18 06:59:01] Arquivo de token não encontrado
+[2025-12-18 06:59:01] Nenhum token disponível
+[2025-12-18 06:59:01] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:03] === Requisição recebida ===
+[2025-12-18 06:59:03] Method: POST
+[2025-12-18 06:59:03] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:03] Action: salvar
+[2025-12-18 06:59:03] Action: SALVAR
+[2025-12-18 06:59:03] Raw input length: 57
+[2025-12-18 06:59:03] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:03] JSON preparado, tamanho: 82
+[2025-12-18 06:59:03] Arquivo de token não encontrado
+[2025-12-18 06:59:03] Nenhum token disponível
+[2025-12-18 06:59:03] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:04] === Requisição recebida ===
+[2025-12-18 06:59:04] Method: GET
+[2025-12-18 06:59:04] URL: /api_google.php?action=carregar
+[2025-12-18 06:59:04] Action: carregar
+[2025-12-18 06:59:04] Action: CARREGAR
+[2025-12-18 06:59:04] Arquivo de token não encontrado
+[2025-12-18 06:59:04] Token não encontrado para carregar
+[2025-12-18 06:59:04] === Requisição recebida ===
+[2025-12-18 06:59:04] Method: GET
+[2025-12-18 06:59:04] URL: /api_google.php?action=carregar
+[2025-12-18 06:59:04] Action: carregar
+[2025-12-18 06:59:04] Action: CARREGAR
+[2025-12-18 06:59:04] Arquivo de token não encontrado
+[2025-12-18 06:59:04] Token não encontrado para carregar
+[2025-12-18 06:59:14] === Requisição recebida ===
+[2025-12-18 06:59:14] Method: POST
+[2025-12-18 06:59:14] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:14] Action: salvar
+[2025-12-18 06:59:14] Action: SALVAR
+[2025-12-18 06:59:14] Raw input length: 57
+[2025-12-18 06:59:14] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:14] JSON preparado, tamanho: 82
+[2025-12-18 06:59:14] Arquivo de token não encontrado
+[2025-12-18 06:59:14] Nenhum token disponível
+[2025-12-18 06:59:14] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:14] === Requisição recebida ===
+[2025-12-18 06:59:14] Method: POST
+[2025-12-18 06:59:14] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:14] Action: salvar
+[2025-12-18 06:59:14] Action: SALVAR
+[2025-12-18 06:59:14] Raw input length: 57
+[2025-12-18 06:59:14] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:14] JSON preparado, tamanho: 82
+[2025-12-18 06:59:14] Arquivo de token não encontrado
+[2025-12-18 06:59:14] Nenhum token disponível
+[2025-12-18 06:59:14] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:24] === Requisição recebida ===
+[2025-12-18 06:59:24] Method: POST
+[2025-12-18 06:59:24] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:24] Action: salvar
+[2025-12-18 06:59:24] Action: SALVAR
+[2025-12-18 06:59:24] Raw input length: 57
+[2025-12-18 06:59:24] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:24] === Requisição recebida ===
+[2025-12-18 06:59:24] JSON preparado, tamanho: 82
+[2025-12-18 06:59:24] Method: POST
+[2025-12-18 06:59:24] Arquivo de token não encontrado
+[2025-12-18 06:59:24] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:24] Nenhum token disponível
+[2025-12-18 06:59:24] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:24] Action: salvar
+[2025-12-18 06:59:24] Action: SALVAR
+[2025-12-18 06:59:24] Raw input length: 57
+[2025-12-18 06:59:24] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:24] JSON preparado, tamanho: 82
+[2025-12-18 06:59:24] Arquivo de token não encontrado
+[2025-12-18 06:59:24] Nenhum token disponível
+[2025-12-18 06:59:24] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:34] === Requisição recebida ===
+[2025-12-18 06:59:34] Method: POST
+[2025-12-18 06:59:34] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:34] Action: salvar
+[2025-12-18 06:59:34] Action: SALVAR
+[2025-12-18 06:59:34] Raw input length: 57
+[2025-12-18 06:59:34] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:34] JSON preparado, tamanho: 82
+[2025-12-18 06:59:34] Arquivo de token não encontrado
+[2025-12-18 06:59:34] Nenhum token disponível
+[2025-12-18 06:59:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:34] === Requisição recebida ===
+[2025-12-18 06:59:34] Method: POST
+[2025-12-18 06:59:34] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:34] Action: salvar
+[2025-12-18 06:59:34] Action: SALVAR
+[2025-12-18 06:59:34] Raw input length: 57
+[2025-12-18 06:59:34] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:34] JSON preparado, tamanho: 82
+[2025-12-18 06:59:34] Arquivo de token não encontrado
+[2025-12-18 06:59:34] Nenhum token disponível
+[2025-12-18 06:59:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:44] === Requisição recebida ===
+[2025-12-18 06:59:44] Method: POST
+[2025-12-18 06:59:44] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:44] Action: salvar
+[2025-12-18 06:59:44] Action: SALVAR
+[2025-12-18 06:59:44] Raw input length: 57
+[2025-12-18 06:59:44] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:44] JSON preparado, tamanho: 82
+[2025-12-18 06:59:44] Arquivo de token não encontrado
+[2025-12-18 06:59:44] Nenhum token disponível
+[2025-12-18 06:59:44] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:44] === Requisição recebida ===
+[2025-12-18 06:59:44] Method: POST
+[2025-12-18 06:59:44] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:44] Action: salvar
+[2025-12-18 06:59:44] Action: SALVAR
+[2025-12-18 06:59:44] Raw input length: 57
+[2025-12-18 06:59:44] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:44] JSON preparado, tamanho: 82
+[2025-12-18 06:59:44] Arquivo de token não encontrado
+[2025-12-18 06:59:44] Nenhum token disponível
+[2025-12-18 06:59:44] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:54] === Requisição recebida ===
+[2025-12-18 06:59:54] Method: POST
+[2025-12-18 06:59:54] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:54] Action: salvar
+[2025-12-18 06:59:54] Action: SALVAR
+[2025-12-18 06:59:54] Raw input length: 57
+[2025-12-18 06:59:54] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:54] JSON preparado, tamanho: 82
+[2025-12-18 06:59:54] Arquivo de token não encontrado
+[2025-12-18 06:59:54] Nenhum token disponível
+[2025-12-18 06:59:54] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 06:59:54] === Requisição recebida ===
+[2025-12-18 06:59:54] Method: POST
+[2025-12-18 06:59:54] URL: /api_google.php?action=salvar
+[2025-12-18 06:59:54] Action: salvar
+[2025-12-18 06:59:54] Action: SALVAR
+[2025-12-18 06:59:54] Raw input length: 57
+[2025-12-18 06:59:54] Dados recebidos, tentando salvar...
+[2025-12-18 06:59:54] JSON preparado, tamanho: 82
+[2025-12-18 06:59:54] Arquivo de token não encontrado
+[2025-12-18 06:59:54] Nenhum token disponível
+[2025-12-18 06:59:54] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:04] === Requisição recebida ===
+[2025-12-18 07:00:04] Method: POST
+[2025-12-18 07:00:04] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:04] Action: salvar
+[2025-12-18 07:00:04] Action: SALVAR
+[2025-12-18 07:00:04] Raw input length: 57
+[2025-12-18 07:00:04] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:04] JSON preparado, tamanho: 82
+[2025-12-18 07:00:04] Arquivo de token não encontrado
+[2025-12-18 07:00:04] Nenhum token disponível
+[2025-12-18 07:00:04] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:04] === Requisição recebida ===
+[2025-12-18 07:00:04] Method: POST
+[2025-12-18 07:00:04] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:04] Action: salvar
+[2025-12-18 07:00:04] Action: SALVAR
+[2025-12-18 07:00:04] Raw input length: 57
+[2025-12-18 07:00:04] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:04] JSON preparado, tamanho: 82
+[2025-12-18 07:00:04] Arquivo de token não encontrado
+[2025-12-18 07:00:04] Nenhum token disponível
+[2025-12-18 07:00:04] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:14] === Requisição recebida ===
+[2025-12-18 07:00:14] Method: POST
+[2025-12-18 07:00:14] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:14] Action: salvar
+[2025-12-18 07:00:14] Action: SALVAR
+[2025-12-18 07:00:14] Raw input length: 57
+[2025-12-18 07:00:14] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:14] JSON preparado, tamanho: 82
+[2025-12-18 07:00:14] Arquivo de token não encontrado
+[2025-12-18 07:00:14] Nenhum token disponível
+[2025-12-18 07:00:14] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:14] === Requisição recebida ===
+[2025-12-18 07:00:14] Method: POST
+[2025-12-18 07:00:14] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:14] Action: salvar
+[2025-12-18 07:00:14] Action: SALVAR
+[2025-12-18 07:00:14] Raw input length: 57
+[2025-12-18 07:00:14] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:14] JSON preparado, tamanho: 82
+[2025-12-18 07:00:14] Arquivo de token não encontrado
+[2025-12-18 07:00:14] Nenhum token disponível
+[2025-12-18 07:00:14] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:24] === Requisição recebida ===
+[2025-12-18 07:00:24] Method: POST
+[2025-12-18 07:00:24] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:24] Action: salvar
+[2025-12-18 07:00:24] Action: SALVAR
+[2025-12-18 07:00:24] Raw input length: 57
+[2025-12-18 07:00:24] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:24] JSON preparado, tamanho: 82
+[2025-12-18 07:00:24] Arquivo de token não encontrado
+[2025-12-18 07:00:24] Nenhum token disponível
+[2025-12-18 07:00:24] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:24] === Requisição recebida ===
+[2025-12-18 07:00:24] Method: POST
+[2025-12-18 07:00:24] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:24] Action: salvar
+[2025-12-18 07:00:24] Action: SALVAR
+[2025-12-18 07:00:24] Raw input length: 57
+[2025-12-18 07:00:24] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:24] JSON preparado, tamanho: 82
+[2025-12-18 07:00:24] Arquivo de token não encontrado
+[2025-12-18 07:00:24] Nenhum token disponível
+[2025-12-18 07:00:24] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:34] === Requisição recebida ===
+[2025-12-18 07:00:34] Method: POST
+[2025-12-18 07:00:34] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:34] Action: salvar
+[2025-12-18 07:00:34] Action: SALVAR
+[2025-12-18 07:00:34] Raw input length: 57
+[2025-12-18 07:00:34] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:34] JSON preparado, tamanho: 82
+[2025-12-18 07:00:34] Arquivo de token não encontrado
+[2025-12-18 07:00:34] Nenhum token disponível
+[2025-12-18 07:00:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:34] === Requisição recebida ===
+[2025-12-18 07:00:34] Method: POST
+[2025-12-18 07:00:34] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:34] Action: salvar
+[2025-12-18 07:00:34] Action: SALVAR
+[2025-12-18 07:00:34] Raw input length: 57
+[2025-12-18 07:00:34] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:34] JSON preparado, tamanho: 82
+[2025-12-18 07:00:34] Arquivo de token não encontrado
+[2025-12-18 07:00:34] Nenhum token disponível
+[2025-12-18 07:00:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:44] === Requisição recebida ===
+[2025-12-18 07:00:44] Method: POST
+[2025-12-18 07:00:44] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:44] Action: salvar
+[2025-12-18 07:00:44] Action: SALVAR
+[2025-12-18 07:00:44] Raw input length: 57
+[2025-12-18 07:00:44] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:44] JSON preparado, tamanho: 82
+[2025-12-18 07:00:44] Arquivo de token não encontrado
+[2025-12-18 07:00:44] Nenhum token disponível
+[2025-12-18 07:00:44] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:44] === Requisição recebida ===
+[2025-12-18 07:00:44] Method: POST
+[2025-12-18 07:00:44] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:44] Action: salvar
+[2025-12-18 07:00:44] Action: SALVAR
+[2025-12-18 07:00:44] Raw input length: 57
+[2025-12-18 07:00:44] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:44] JSON preparado, tamanho: 82
+[2025-12-18 07:00:44] Arquivo de token não encontrado
+[2025-12-18 07:00:44] Nenhum token disponível
+[2025-12-18 07:00:44] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:54] === Requisição recebida ===
+[2025-12-18 07:00:54] Method: POST
+[2025-12-18 07:00:54] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:54] Action: salvar
+[2025-12-18 07:00:54] Action: SALVAR
+[2025-12-18 07:00:54] Raw input length: 57
+[2025-12-18 07:00:54] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:54] JSON preparado, tamanho: 82
+[2025-12-18 07:00:54] Arquivo de token não encontrado
+[2025-12-18 07:00:54] Nenhum token disponível
+[2025-12-18 07:00:54] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:00:54] === Requisição recebida ===
+[2025-12-18 07:00:54] Method: POST
+[2025-12-18 07:00:54] URL: /api_google.php?action=salvar
+[2025-12-18 07:00:54] Action: salvar
+[2025-12-18 07:00:54] Action: SALVAR
+[2025-12-18 07:00:54] Raw input length: 57
+[2025-12-18 07:00:54] Dados recebidos, tentando salvar...
+[2025-12-18 07:00:54] JSON preparado, tamanho: 82
+[2025-12-18 07:00:54] Arquivo de token não encontrado
+[2025-12-18 07:00:54] Nenhum token disponível
+[2025-12-18 07:00:54] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:04] === Requisição recebida ===
+[2025-12-18 07:01:04] Method: POST
+[2025-12-18 07:01:04] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:04] Action: salvar
+[2025-12-18 07:01:04] Action: SALVAR
+[2025-12-18 07:01:04] Raw input length: 57
+[2025-12-18 07:01:04] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:04] JSON preparado, tamanho: 82
+[2025-12-18 07:01:04] Arquivo de token não encontrado
+[2025-12-18 07:01:04] Nenhum token disponível
+[2025-12-18 07:01:04] === Requisição recebida ===
+[2025-12-18 07:01:04] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:04] Method: POST
+[2025-12-18 07:01:04] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:04] Action: salvar
+[2025-12-18 07:01:04] Action: SALVAR
+[2025-12-18 07:01:04] Raw input length: 57
+[2025-12-18 07:01:04] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:04] JSON preparado, tamanho: 82
+[2025-12-18 07:01:04] Arquivo de token não encontrado
+[2025-12-18 07:01:04] Nenhum token disponível
+[2025-12-18 07:01:04] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:13] === Requisição recebida ===
+[2025-12-18 07:01:13] Method: POST
+[2025-12-18 07:01:13] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:13] Action: salvar
+[2025-12-18 07:01:13] Action: SALVAR
+[2025-12-18 07:01:13] Raw input length: 57
+[2025-12-18 07:01:13] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:13] JSON preparado, tamanho: 82
+[2025-12-18 07:01:13] Arquivo de token não encontrado
+[2025-12-18 07:01:13] Nenhum token disponível
+[2025-12-18 07:01:13] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:13] === Requisição recebida ===
+[2025-12-18 07:01:13] Method: POST
+[2025-12-18 07:01:13] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:13] Action: salvar
+[2025-12-18 07:01:13] Action: SALVAR
+[2025-12-18 07:01:13] Raw input length: 57
+[2025-12-18 07:01:13] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:13] JSON preparado, tamanho: 82
+[2025-12-18 07:01:13] Arquivo de token não encontrado
+[2025-12-18 07:01:13] Nenhum token disponível
+[2025-12-18 07:01:13] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:23] === Requisição recebida ===
+[2025-12-18 07:01:23] Method: POST
+[2025-12-18 07:01:23] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:23] Action: salvar
+[2025-12-18 07:01:23] Action: SALVAR
+[2025-12-18 07:01:23] Raw input length: 57
+[2025-12-18 07:01:23] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:23] JSON preparado, tamanho: 82
+[2025-12-18 07:01:23] Arquivo de token não encontrado
+[2025-12-18 07:01:23] Nenhum token disponível
+[2025-12-18 07:01:23] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:23] === Requisição recebida ===
+[2025-12-18 07:01:23] Method: POST
+[2025-12-18 07:01:23] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:23] Action: salvar
+[2025-12-18 07:01:23] Action: SALVAR
+[2025-12-18 07:01:23] Raw input length: 57
+[2025-12-18 07:01:23] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:23] JSON preparado, tamanho: 82
+[2025-12-18 07:01:23] Arquivo de token não encontrado
+[2025-12-18 07:01:23] Nenhum token disponível
+[2025-12-18 07:01:23] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:33] === Requisição recebida ===
+[2025-12-18 07:01:33] Method: POST
+[2025-12-18 07:01:33] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:33] Action: salvar
+[2025-12-18 07:01:33] Action: SALVAR
+[2025-12-18 07:01:33] Raw input length: 57
+[2025-12-18 07:01:33] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:33] JSON preparado, tamanho: 82
+[2025-12-18 07:01:33] Arquivo de token não encontrado
+[2025-12-18 07:01:33] Nenhum token disponível
+[2025-12-18 07:01:33] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:33] === Requisição recebida ===
+[2025-12-18 07:01:33] Method: POST
+[2025-12-18 07:01:33] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:33] Action: salvar
+[2025-12-18 07:01:33] Action: SALVAR
+[2025-12-18 07:01:33] Raw input length: 57
+[2025-12-18 07:01:33] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:33] JSON preparado, tamanho: 82
+[2025-12-18 07:01:33] Arquivo de token não encontrado
+[2025-12-18 07:01:33] Nenhum token disponível
+[2025-12-18 07:01:33] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:43] === Requisição recebida ===
+[2025-12-18 07:01:43] Method: POST
+[2025-12-18 07:01:43] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:43] Action: salvar
+[2025-12-18 07:01:43] Action: SALVAR
+[2025-12-18 07:01:43] Raw input length: 57
+[2025-12-18 07:01:43] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:43] JSON preparado, tamanho: 82
+[2025-12-18 07:01:43] Arquivo de token não encontrado
+[2025-12-18 07:01:43] Nenhum token disponível
+[2025-12-18 07:01:43] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:43] === Requisição recebida ===
+[2025-12-18 07:01:43] Method: POST
+[2025-12-18 07:01:43] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:43] Action: salvar
+[2025-12-18 07:01:43] Action: SALVAR
+[2025-12-18 07:01:43] Raw input length: 57
+[2025-12-18 07:01:43] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:43] JSON preparado, tamanho: 82
+[2025-12-18 07:01:43] Arquivo de token não encontrado
+[2025-12-18 07:01:43] Nenhum token disponível
+[2025-12-18 07:01:43] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:53] === Requisição recebida ===
+[2025-12-18 07:01:53] Method: POST
+[2025-12-18 07:01:53] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:53] Action: salvar
+[2025-12-18 07:01:53] Action: SALVAR
+[2025-12-18 07:01:53] Raw input length: 57
+[2025-12-18 07:01:53] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:53] JSON preparado, tamanho: 82
+[2025-12-18 07:01:53] Arquivo de token não encontrado
+[2025-12-18 07:01:53] Nenhum token disponível
+[2025-12-18 07:01:53] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:01:53] === Requisição recebida ===
+[2025-12-18 07:01:53] Method: POST
+[2025-12-18 07:01:53] URL: /api_google.php?action=salvar
+[2025-12-18 07:01:53] Action: salvar
+[2025-12-18 07:01:53] Action: SALVAR
+[2025-12-18 07:01:53] Raw input length: 57
+[2025-12-18 07:01:53] Dados recebidos, tentando salvar...
+[2025-12-18 07:01:53] JSON preparado, tamanho: 82
+[2025-12-18 07:01:53] Arquivo de token não encontrado
+[2025-12-18 07:01:53] Nenhum token disponível
+[2025-12-18 07:01:53] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:03] === Requisição recebida ===
+[2025-12-18 07:02:03] Method: POST
+[2025-12-18 07:02:03] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:03] Action: salvar
+[2025-12-18 07:02:03] Action: SALVAR
+[2025-12-18 07:02:03] Raw input length: 57
+[2025-12-18 07:02:03] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:03] JSON preparado, tamanho: 82
+[2025-12-18 07:02:03] Arquivo de token não encontrado
+[2025-12-18 07:02:03] Nenhum token disponível
+[2025-12-18 07:02:03] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:03] === Requisição recebida ===
+[2025-12-18 07:02:03] Method: POST
+[2025-12-18 07:02:03] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:03] Action: salvar
+[2025-12-18 07:02:03] Action: SALVAR
+[2025-12-18 07:02:03] Raw input length: 57
+[2025-12-18 07:02:03] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:03] JSON preparado, tamanho: 82
+[2025-12-18 07:02:03] Arquivo de token não encontrado
+[2025-12-18 07:02:03] Nenhum token disponível
+[2025-12-18 07:02:03] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:14] === Requisição recebida ===
+[2025-12-18 07:02:14] Method: POST
+[2025-12-18 07:02:14] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:14] Action: salvar
+[2025-12-18 07:02:14] Action: SALVAR
+[2025-12-18 07:02:14] Raw input length: 57
+[2025-12-18 07:02:14] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:14] JSON preparado, tamanho: 82
+[2025-12-18 07:02:14] Arquivo de token não encontrado
+[2025-12-18 07:02:14] Nenhum token disponível
+[2025-12-18 07:02:14] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:14] === Requisição recebida ===
+[2025-12-18 07:02:14] Method: POST
+[2025-12-18 07:02:14] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:14] Action: salvar
+[2025-12-18 07:02:14] Action: SALVAR
+[2025-12-18 07:02:14] Raw input length: 57
+[2025-12-18 07:02:14] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:14] JSON preparado, tamanho: 82
+[2025-12-18 07:02:14] Arquivo de token não encontrado
+[2025-12-18 07:02:14] Nenhum token disponível
+[2025-12-18 07:02:14] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:24] === Requisição recebida ===
+[2025-12-18 07:02:24] Method: POST
+[2025-12-18 07:02:24] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:24] Action: salvar
+[2025-12-18 07:02:24] Action: SALVAR
+[2025-12-18 07:02:24] Raw input length: 57
+[2025-12-18 07:02:24] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:24] JSON preparado, tamanho: 82
+[2025-12-18 07:02:24] Arquivo de token não encontrado
+[2025-12-18 07:02:24] Nenhum token disponível
+[2025-12-18 07:02:24] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:24] === Requisição recebida ===
+[2025-12-18 07:02:24] Method: POST
+[2025-12-18 07:02:24] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:24] Action: salvar
+[2025-12-18 07:02:24] Action: SALVAR
+[2025-12-18 07:02:24] Raw input length: 57
+[2025-12-18 07:02:24] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:24] JSON preparado, tamanho: 82
+[2025-12-18 07:02:24] Arquivo de token não encontrado
+[2025-12-18 07:02:24] Nenhum token disponível
+[2025-12-18 07:02:24] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:34] === Requisição recebida ===
+[2025-12-18 07:02:34] Method: POST
+[2025-12-18 07:02:34] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:34] Action: salvar
+[2025-12-18 07:02:34] Action: SALVAR
+[2025-12-18 07:02:34] Raw input length: 57
+[2025-12-18 07:02:34] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:34] JSON preparado, tamanho: 82
+[2025-12-18 07:02:34] Arquivo de token não encontrado
+[2025-12-18 07:02:34] Nenhum token disponível
+[2025-12-18 07:02:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:34] === Requisição recebida ===
+[2025-12-18 07:02:34] Method: POST
+[2025-12-18 07:02:34] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:34] Action: salvar
+[2025-12-18 07:02:34] Action: SALVAR
+[2025-12-18 07:02:34] Raw input length: 57
+[2025-12-18 07:02:34] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:34] JSON preparado, tamanho: 82
+[2025-12-18 07:02:34] Arquivo de token não encontrado
+[2025-12-18 07:02:34] Nenhum token disponível
+[2025-12-18 07:02:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:43] === Requisição recebida ===
+[2025-12-18 07:02:43] Method: POST
+[2025-12-18 07:02:43] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:43] Action: salvar
+[2025-12-18 07:02:43] Action: SALVAR
+[2025-12-18 07:02:43] Raw input length: 57
+[2025-12-18 07:02:43] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:43] JSON preparado, tamanho: 82
+[2025-12-18 07:02:43] Arquivo de token não encontrado
+[2025-12-18 07:02:43] Nenhum token disponível
+[2025-12-18 07:02:43] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:43] === Requisição recebida ===
+[2025-12-18 07:02:43] Method: POST
+[2025-12-18 07:02:43] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:43] Action: salvar
+[2025-12-18 07:02:43] Action: SALVAR
+[2025-12-18 07:02:43] Raw input length: 57
+[2025-12-18 07:02:43] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:43] JSON preparado, tamanho: 82
+[2025-12-18 07:02:43] Arquivo de token não encontrado
+[2025-12-18 07:02:43] Nenhum token disponível
+[2025-12-18 07:02:43] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:45] === Requisição recebida ===
+[2025-12-18 07:02:45] Method: POST
+[2025-12-18 07:02:45] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:45] Action: salvar
+[2025-12-18 07:02:45] Action: SALVAR
+[2025-12-18 07:02:45] Raw input length: 57
+[2025-12-18 07:02:45] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:45] JSON preparado, tamanho: 82
+[2025-12-18 07:02:45] Arquivo de token não encontrado
+[2025-12-18 07:02:45] Nenhum token disponível
+[2025-12-18 07:02:45] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:46] === Requisição recebida ===
+[2025-12-18 07:02:46] Method: GET
+[2025-12-18 07:02:46] URL: /api_google.php?action=carregar
+[2025-12-18 07:02:46] Action: carregar
+[2025-12-18 07:02:46] Action: CARREGAR
+[2025-12-18 07:02:46] Arquivo de token não encontrado
+[2025-12-18 07:02:46] Token não encontrado para carregar
+[2025-12-18 07:02:46] === Requisição recebida ===
+[2025-12-18 07:02:46] Method: GET
+[2025-12-18 07:02:46] URL: /api_google.php?action=carregar
+[2025-12-18 07:02:46] Action: carregar
+[2025-12-18 07:02:46] Action: CARREGAR
+[2025-12-18 07:02:46] Arquivo de token não encontrado
+[2025-12-18 07:02:46] Token não encontrado para carregar
+[2025-12-18 07:02:49] === Requisição recebida ===
+[2025-12-18 07:02:49] Method: POST
+[2025-12-18 07:02:49] URL: /api_google.php?action=salvar
+[2025-12-18 07:02:49] Action: salvar
+[2025-12-18 07:02:49] Action: SALVAR
+[2025-12-18 07:02:49] Raw input length: 57
+[2025-12-18 07:02:49] Dados recebidos, tentando salvar...
+[2025-12-18 07:02:49] JSON preparado, tamanho: 82
+[2025-12-18 07:02:49] Arquivo de token não encontrado
+[2025-12-18 07:02:49] Nenhum token disponível
+[2025-12-18 07:02:49] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:02:50] === Requisição recebida ===
+[2025-12-18 07:02:50] Method: GET
+[2025-12-18 07:02:50] URL: /api_google.php?action=carregar
+[2025-12-18 07:02:50] Action: carregar
+[2025-12-18 07:02:50] Action: CARREGAR
+[2025-12-18 07:02:50] Arquivo de token não encontrado
+[2025-12-18 07:02:50] Token não encontrado para carregar
+[2025-12-18 07:02:50] === Requisição recebida ===
+[2025-12-18 07:02:50] Method: GET
+[2025-12-18 07:02:50] URL: /api_google.php?action=carregar
+[2025-12-18 07:02:50] Action: carregar
+[2025-12-18 07:02:50] Action: CARREGAR
+[2025-12-18 07:02:50] Arquivo de token não encontrado
+[2025-12-18 07:02:50] Token não encontrado para carregar
+[2025-12-18 07:03:00] === Requisição recebida ===
+[2025-12-18 07:03:00] Method: POST
+[2025-12-18 07:03:00] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:00] Action: salvar
+[2025-12-18 07:03:00] Action: SALVAR
+[2025-12-18 07:03:00] Raw input length: 57
+[2025-12-18 07:03:00] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:00] JSON preparado, tamanho: 82
+[2025-12-18 07:03:00] Arquivo de token não encontrado
+[2025-12-18 07:03:00] Nenhum token disponível
+[2025-12-18 07:03:00] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:00] === Requisição recebida ===
+[2025-12-18 07:03:00] Method: POST
+[2025-12-18 07:03:00] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:00] Action: salvar
+[2025-12-18 07:03:00] Action: SALVAR
+[2025-12-18 07:03:00] Raw input length: 57
+[2025-12-18 07:03:00] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:00] JSON preparado, tamanho: 82
+[2025-12-18 07:03:00] Arquivo de token não encontrado
+[2025-12-18 07:03:00] Nenhum token disponível
+[2025-12-18 07:03:00] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:10] === Requisição recebida ===
+[2025-12-18 07:03:10] Method: POST
+[2025-12-18 07:03:10] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:10] Action: salvar
+[2025-12-18 07:03:10] Action: SALVAR
+[2025-12-18 07:03:10] Raw input length: 57
+[2025-12-18 07:03:10] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:10] JSON preparado, tamanho: 82
+[2025-12-18 07:03:10] Arquivo de token não encontrado
+[2025-12-18 07:03:10] Nenhum token disponível
+[2025-12-18 07:03:10] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:10] === Requisição recebida ===
+[2025-12-18 07:03:10] Method: POST
+[2025-12-18 07:03:10] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:10] Action: salvar
+[2025-12-18 07:03:10] Action: SALVAR
+[2025-12-18 07:03:10] Raw input length: 57
+[2025-12-18 07:03:10] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:10] JSON preparado, tamanho: 82
+[2025-12-18 07:03:10] Arquivo de token não encontrado
+[2025-12-18 07:03:10] Nenhum token disponível
+[2025-12-18 07:03:10] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:20] === Requisição recebida ===
+[2025-12-18 07:03:20] Method: POST
+[2025-12-18 07:03:20] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:20] Action: salvar
+[2025-12-18 07:03:20] Action: SALVAR
+[2025-12-18 07:03:20] Raw input length: 57
+[2025-12-18 07:03:20] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:20] JSON preparado, tamanho: 82
+[2025-12-18 07:03:20] Arquivo de token não encontrado
+[2025-12-18 07:03:20] Nenhum token disponível
+[2025-12-18 07:03:20] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:20] === Requisição recebida ===
+[2025-12-18 07:03:20] Method: POST
+[2025-12-18 07:03:20] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:20] Action: salvar
+[2025-12-18 07:03:20] Action: SALVAR
+[2025-12-18 07:03:20] Raw input length: 57
+[2025-12-18 07:03:20] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:20] JSON preparado, tamanho: 82
+[2025-12-18 07:03:20] Arquivo de token não encontrado
+[2025-12-18 07:03:20] Nenhum token disponível
+[2025-12-18 07:03:20] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:20] === Requisição recebida ===
+[2025-12-18 07:03:20] Method: POST
+[2025-12-18 07:03:20] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:20] Action: salvar
+[2025-12-18 07:03:20] Action: SALVAR
+[2025-12-18 07:03:20] Raw input length: 57
+[2025-12-18 07:03:20] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:20] JSON preparado, tamanho: 82
+[2025-12-18 07:03:20] Arquivo de token não encontrado
+[2025-12-18 07:03:20] Nenhum token disponível
+[2025-12-18 07:03:20] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:22] === Requisição recebida ===
+[2025-12-18 07:03:22] Method: GET
+[2025-12-18 07:03:22] URL: /api_google.php?action=carregar
+[2025-12-18 07:03:22] Action: carregar
+[2025-12-18 07:03:22] Action: CARREGAR
+[2025-12-18 07:03:22] Arquivo de token não encontrado
+[2025-12-18 07:03:22] Token não encontrado para carregar
+[2025-12-18 07:03:22] === Requisição recebida ===
+[2025-12-18 07:03:22] Method: GET
+[2025-12-18 07:03:22] URL: /api_google.php?action=carregar
+[2025-12-18 07:03:22] Action: carregar
+[2025-12-18 07:03:22] Action: CARREGAR
+[2025-12-18 07:03:22] Arquivo de token não encontrado
+[2025-12-18 07:03:22] Token não encontrado para carregar
+[2025-12-18 07:03:23] === Requisição recebida ===
+[2025-12-18 07:03:23] Method: POST
+[2025-12-18 07:03:23] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:23] Action: salvar
+[2025-12-18 07:03:23] Action: SALVAR
+[2025-12-18 07:03:23] Raw input length: 57
+[2025-12-18 07:03:23] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:23] JSON preparado, tamanho: 82
+[2025-12-18 07:03:23] Arquivo de token não encontrado
+[2025-12-18 07:03:23] Nenhum token disponível
+[2025-12-18 07:03:23] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:24] === Requisição recebida ===
+[2025-12-18 07:03:24] Method: GET
+[2025-12-18 07:03:24] URL: /api_google.php?action=carregar
+[2025-12-18 07:03:24] Action: carregar
+[2025-12-18 07:03:24] Action: CARREGAR
+[2025-12-18 07:03:24] Arquivo de token não encontrado
+[2025-12-18 07:03:24] Token não encontrado para carregar
+[2025-12-18 07:03:24] === Requisição recebida ===
+[2025-12-18 07:03:24] Method: GET
+[2025-12-18 07:03:24] URL: /api_google.php?action=carregar
+[2025-12-18 07:03:24] Action: carregar
+[2025-12-18 07:03:24] Action: CARREGAR
+[2025-12-18 07:03:24] Arquivo de token não encontrado
+[2025-12-18 07:03:24] Token não encontrado para carregar
+[2025-12-18 07:03:34] === Requisição recebida ===
+[2025-12-18 07:03:34] Method: POST
+[2025-12-18 07:03:34] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:34] Action: salvar
+[2025-12-18 07:03:34] Action: SALVAR
+[2025-12-18 07:03:34] Raw input length: 57
+[2025-12-18 07:03:34] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:34] JSON preparado, tamanho: 82
+[2025-12-18 07:03:34] Arquivo de token não encontrado
+[2025-12-18 07:03:34] Nenhum token disponível
+[2025-12-18 07:03:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:34] === Requisição recebida ===
+[2025-12-18 07:03:34] Method: POST
+[2025-12-18 07:03:34] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:34] Action: salvar
+[2025-12-18 07:03:34] Action: SALVAR
+[2025-12-18 07:03:34] Raw input length: 57
+[2025-12-18 07:03:34] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:34] JSON preparado, tamanho: 82
+[2025-12-18 07:03:34] Arquivo de token não encontrado
+[2025-12-18 07:03:34] Nenhum token disponível
+[2025-12-18 07:03:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:44] === Requisição recebida ===
+[2025-12-18 07:03:44] Method: POST
+[2025-12-18 07:03:44] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:44] Action: salvar
+[2025-12-18 07:03:44] Action: SALVAR
+[2025-12-18 07:03:44] Raw input length: 57
+[2025-12-18 07:03:44] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:44] JSON preparado, tamanho: 82
+[2025-12-18 07:03:44] Arquivo de token não encontrado
+[2025-12-18 07:03:44] Nenhum token disponível
+[2025-12-18 07:03:44] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:44] === Requisição recebida ===
+[2025-12-18 07:03:44] Method: POST
+[2025-12-18 07:03:44] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:44] Action: salvar
+[2025-12-18 07:03:44] Action: SALVAR
+[2025-12-18 07:03:44] Raw input length: 57
+[2025-12-18 07:03:44] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:44] JSON preparado, tamanho: 82
+[2025-12-18 07:03:44] Arquivo de token não encontrado
+[2025-12-18 07:03:44] Nenhum token disponível
+[2025-12-18 07:03:44] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:54] === Requisição recebida ===
+[2025-12-18 07:03:54] Method: POST
+[2025-12-18 07:03:54] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:54] Action: salvar
+[2025-12-18 07:03:54] Action: SALVAR
+[2025-12-18 07:03:54] Raw input length: 57
+[2025-12-18 07:03:54] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:54] JSON preparado, tamanho: 82
+[2025-12-18 07:03:54] Arquivo de token não encontrado
+[2025-12-18 07:03:54] Nenhum token disponível
+[2025-12-18 07:03:54] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:54] === Requisição recebida ===
+[2025-12-18 07:03:54] Method: POST
+[2025-12-18 07:03:54] URL: /api_google.php?action=salvar
+[2025-12-18 07:03:54] Action: salvar
+[2025-12-18 07:03:54] Action: SALVAR
+[2025-12-18 07:03:54] Raw input length: 57
+[2025-12-18 07:03:54] Dados recebidos, tentando salvar...
+[2025-12-18 07:03:54] JSON preparado, tamanho: 82
+[2025-12-18 07:03:54] Arquivo de token não encontrado
+[2025-12-18 07:03:54] Nenhum token disponível
+[2025-12-18 07:03:54] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:03:58] === Requisição recebida ===
+[2025-12-18 07:03:58] Method: GET
+[2025-12-18 07:03:58] URL: /api_google.php?action=carregar
+[2025-12-18 07:03:58] Action: carregar
+[2025-12-18 07:03:58] Action: CARREGAR
+[2025-12-18 07:03:58] Arquivo de token não encontrado
+[2025-12-18 07:03:58] Token não encontrado para carregar
+[2025-12-18 07:04:04] === Requisição recebida ===
+[2025-12-18 07:04:04] Method: POST
+[2025-12-18 07:04:04] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:04] Action: salvar
+[2025-12-18 07:04:04] Action: SALVAR
+[2025-12-18 07:04:04] Raw input length: 57
+[2025-12-18 07:04:04] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:04] JSON preparado, tamanho: 82
+[2025-12-18 07:04:04] Arquivo de token não encontrado
+[2025-12-18 07:04:04] Nenhum token disponível
+[2025-12-18 07:04:04] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:04:04] === Requisição recebida ===
+[2025-12-18 07:04:04] Method: POST
+[2025-12-18 07:04:04] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:04] Action: salvar
+[2025-12-18 07:04:04] Action: SALVAR
+[2025-12-18 07:04:04] Raw input length: 57
+[2025-12-18 07:04:04] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:04] JSON preparado, tamanho: 82
+[2025-12-18 07:04:04] Arquivo de token não encontrado
+[2025-12-18 07:04:04] Nenhum token disponível
+[2025-12-18 07:04:04] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:04:10] === Requisição recebida ===
+[2025-12-18 07:04:10] Method: GET
+[2025-12-18 07:04:10] URL: /api_google.php?action=carregar
+[2025-12-18 07:04:10] Action: carregar
+[2025-12-18 07:04:10] Action: CARREGAR
+[2025-12-18 07:04:10] Arquivo de token não encontrado
+[2025-12-18 07:04:10] Token não encontrado para carregar
+[2025-12-18 07:04:14] === Requisição recebida ===
+[2025-12-18 07:04:14] Method: POST
+[2025-12-18 07:04:14] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:14] Action: salvar
+[2025-12-18 07:04:14] Action: SALVAR
+[2025-12-18 07:04:14] Raw input length: 57
+[2025-12-18 07:04:14] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:14] JSON preparado, tamanho: 82
+[2025-12-18 07:04:14] Arquivo de token não encontrado
+[2025-12-18 07:04:14] Nenhum token disponível
+[2025-12-18 07:04:14] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:04:14] === Requisição recebida ===
+[2025-12-18 07:04:14] Method: POST
+[2025-12-18 07:04:14] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:14] Action: salvar
+[2025-12-18 07:04:14] Action: SALVAR
+[2025-12-18 07:04:14] Raw input length: 57
+[2025-12-18 07:04:14] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:14] JSON preparado, tamanho: 82
+[2025-12-18 07:04:14] Arquivo de token não encontrado
+[2025-12-18 07:04:14] Nenhum token disponível
+[2025-12-18 07:04:14] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:04:24] === Requisição recebida ===
+[2025-12-18 07:04:24] Method: POST
+[2025-12-18 07:04:24] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:24] Action: salvar
+[2025-12-18 07:04:24] Action: SALVAR
+[2025-12-18 07:04:24] Raw input length: 57
+[2025-12-18 07:04:24] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:24] JSON preparado, tamanho: 82
+[2025-12-18 07:04:24] Arquivo de token não encontrado
+[2025-12-18 07:04:24] Nenhum token disponível
+[2025-12-18 07:04:24] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:04:24] === Requisição recebida ===
+[2025-12-18 07:04:24] Method: POST
+[2025-12-18 07:04:24] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:24] Action: salvar
+[2025-12-18 07:04:24] Action: SALVAR
+[2025-12-18 07:04:24] Raw input length: 57
+[2025-12-18 07:04:24] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:24] JSON preparado, tamanho: 82
+[2025-12-18 07:04:24] Arquivo de token não encontrado
+[2025-12-18 07:04:24] Nenhum token disponível
+[2025-12-18 07:04:24] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:04:34] === Requisição recebida ===
+[2025-12-18 07:04:34] Method: POST
+[2025-12-18 07:04:34] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:34] Action: salvar
+[2025-12-18 07:04:34] Action: SALVAR
+[2025-12-18 07:04:34] Raw input length: 57
+[2025-12-18 07:04:34] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:34] JSON preparado, tamanho: 82
+[2025-12-18 07:04:34] Arquivo de token não encontrado
+[2025-12-18 07:04:34] Nenhum token disponível
+[2025-12-18 07:04:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:04:34] === Requisição recebida ===
+[2025-12-18 07:04:34] Method: POST
+[2025-12-18 07:04:34] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:34] Action: salvar
+[2025-12-18 07:04:34] Action: SALVAR
+[2025-12-18 07:04:34] Raw input length: 57
+[2025-12-18 07:04:34] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:34] JSON preparado, tamanho: 82
+[2025-12-18 07:04:34] Arquivo de token não encontrado
+[2025-12-18 07:04:34] Nenhum token disponível
+[2025-12-18 07:04:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:04:44] === Requisição recebida ===
+[2025-12-18 07:04:44] Method: POST
+[2025-12-18 07:04:44] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:44] Action: salvar
+[2025-12-18 07:04:44] Action: SALVAR
+[2025-12-18 07:04:44] Raw input length: 57
+[2025-12-18 07:04:44] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:44] JSON preparado, tamanho: 82
+[2025-12-18 07:04:44] Arquivo de token não encontrado
+[2025-12-18 07:04:44] Nenhum token disponível
+[2025-12-18 07:04:44] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:04:44] === Requisição recebida ===
+[2025-12-18 07:04:44] Method: POST
+[2025-12-18 07:04:44] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:44] Action: salvar
+[2025-12-18 07:04:44] Action: SALVAR
+[2025-12-18 07:04:44] Raw input length: 57
+[2025-12-18 07:04:44] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:44] JSON preparado, tamanho: 82
+[2025-12-18 07:04:44] Arquivo de token não encontrado
+[2025-12-18 07:04:44] Nenhum token disponível
+[2025-12-18 07:04:44] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:04:54] === Requisição recebida ===
+[2025-12-18 07:04:54] Method: POST
+[2025-12-18 07:04:54] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:54] Action: salvar
+[2025-12-18 07:04:54] Action: SALVAR
+[2025-12-18 07:04:54] Raw input length: 57
+[2025-12-18 07:04:54] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:54] JSON preparado, tamanho: 82
+[2025-12-18 07:04:54] Arquivo de token não encontrado
+[2025-12-18 07:04:54] Nenhum token disponível
+[2025-12-18 07:04:54] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:04:54] === Requisição recebida ===
+[2025-12-18 07:04:54] Method: POST
+[2025-12-18 07:04:54] URL: /api_google.php?action=salvar
+[2025-12-18 07:04:54] Action: salvar
+[2025-12-18 07:04:54] Action: SALVAR
+[2025-12-18 07:04:54] Raw input length: 57
+[2025-12-18 07:04:54] Dados recebidos, tentando salvar...
+[2025-12-18 07:04:54] JSON preparado, tamanho: 82
+[2025-12-18 07:04:54] Arquivo de token não encontrado
+[2025-12-18 07:04:54] Nenhum token disponível
+[2025-12-18 07:04:54] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:05:13] === Requisição recebida ===
+[2025-12-18 07:05:13] Method: POST
+[2025-12-18 07:05:13] URL: /api_google.php?action=salvar
+[2025-12-18 07:05:13] Action: salvar
+[2025-12-18 07:05:13] Action: SALVAR
+[2025-12-18 07:05:13] Raw input length: 57
+[2025-12-18 07:05:13] Dados recebidos, tentando salvar...
+[2025-12-18 07:05:13] JSON preparado, tamanho: 82
+[2025-12-18 07:05:13] Arquivo de token não encontrado
+[2025-12-18 07:05:13] Nenhum token disponível
+[2025-12-18 07:05:13] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:05:13] === Requisição recebida ===
+[2025-12-18 07:05:13] Method: POST
+[2025-12-18 07:05:13] URL: /api_google.php?action=salvar
+[2025-12-18 07:05:13] Action: salvar
+[2025-12-18 07:05:13] Action: SALVAR
+[2025-12-18 07:05:13] Raw input length: 57
+[2025-12-18 07:05:13] Dados recebidos, tentando salvar...
+[2025-12-18 07:05:13] JSON preparado, tamanho: 82
+[2025-12-18 07:05:13] Arquivo de token não encontrado
+[2025-12-18 07:05:13] Nenhum token disponível
+[2025-12-18 07:05:13] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:05:24] === Requisição recebida ===
+[2025-12-18 07:05:24] Method: POST
+[2025-12-18 07:05:24] URL: /api_google.php?action=salvar
+[2025-12-18 07:05:24] Action: salvar
+[2025-12-18 07:05:24] Action: SALVAR
+[2025-12-18 07:05:24] Raw input length: 57
+[2025-12-18 07:05:24] Dados recebidos, tentando salvar...
+[2025-12-18 07:05:24] JSON preparado, tamanho: 82
+[2025-12-18 07:05:24] Arquivo de token não encontrado
+[2025-12-18 07:05:24] Nenhum token disponível
+[2025-12-18 07:05:24] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:05:24] === Requisição recebida ===
+[2025-12-18 07:05:24] Method: POST
+[2025-12-18 07:05:24] URL: /api_google.php?action=salvar
+[2025-12-18 07:05:24] Action: salvar
+[2025-12-18 07:05:24] Action: SALVAR
+[2025-12-18 07:05:24] Raw input length: 57
+[2025-12-18 07:05:24] Dados recebidos, tentando salvar...
+[2025-12-18 07:05:24] JSON preparado, tamanho: 82
+[2025-12-18 07:05:24] Arquivo de token não encontrado
+[2025-12-18 07:05:24] Nenhum token disponível
+[2025-12-18 07:05:24] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:05:34] === Requisição recebida ===
+[2025-12-18 07:05:34] Method: POST
+[2025-12-18 07:05:34] URL: /api_google.php?action=salvar
+[2025-12-18 07:05:34] Action: salvar
+[2025-12-18 07:05:34] Action: SALVAR
+[2025-12-18 07:05:34] Raw input length: 57
+[2025-12-18 07:05:34] Dados recebidos, tentando salvar...
+[2025-12-18 07:05:34] JSON preparado, tamanho: 82
+[2025-12-18 07:05:34] Arquivo de token não encontrado
+[2025-12-18 07:05:34] Nenhum token disponível
+[2025-12-18 07:05:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
+[2025-12-18 07:05:34] === Requisição recebida ===
+[2025-12-18 07:05:34] Method: POST
+[2025-12-18 07:05:34] URL: /api_google.php?action=salvar
+[2025-12-18 07:05:34] Action: salvar
+[2025-12-18 07:05:34] Action: SALVAR
+[2025-12-18 07:05:34] Raw input length: 57
+[2025-12-18 07:05:34] Dados recebidos, tentando salvar...
+[2025-12-18 07:05:34] JSON preparado, tamanho: 82
+[2025-12-18 07:05:34] Arquivo de token não encontrado
+[2025-12-18 07:05:34] Nenhum token disponível
+[2025-12-18 07:05:34] Resultado do salvamento: {"erro":"Token n\u00e3o encontrado"}
